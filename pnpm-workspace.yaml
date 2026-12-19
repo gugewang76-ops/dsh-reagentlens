@@ -1,0 +1,3 @@
+# Keep development installs self-contained. esbuild uses its platform package.
+allowBuilds:
+  esbuild: false
