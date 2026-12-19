@@ -1,0 +1,1288 @@
+[
+  {
+    "name": "BCA 蛋白浓度测定试剂盒",
+    "brand": "Beyotime",
+    "sku": "P0012",
+    "kind": "试剂盒",
+    "aliases": [
+      "BCA 蛋白定量试剂盒",
+      "BCA 蛋白检测试剂盒",
+      "BCA protein assay kit",
+      "BCA 试剂盒",
+      "总蛋白定量",
+      "碧云天"
+    ],
+    "url": "https://beyotime.com/goods.do?lcode3=001002006&method=lcode3",
+    "packs": [
+      {
+        "size": "500 次",
+        "price": 329,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "比色法"
+    ],
+    "note": "常规型。预算可按标称检测次数估算，实际样本数还取决于标准品和对照占用。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Pierce BCA 蛋白检测试剂盒",
+    "brand": "Thermo Fisher",
+    "sku": "23225",
+    "kind": "试剂盒",
+    "aliases": [
+      "BCA 蛋白定量试剂盒",
+      "BCA 蛋白检测试剂盒",
+      "BCA protein assay kit",
+      "BCA 试剂盒",
+      "总蛋白定量",
+      "Thermo Scientific",
+      "Pierce",
+      "赛默飞",
+      "Thermo Fisher Scientific"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/cn/zh/23225",
+    "packs": [
+      {
+        "size": "1 L",
+        "price": 3088,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "比色法"
+    ],
+    "note": "含 BSA 标准品。此处列原价，官网另列线上优惠 ¥1,650，截至 2026-12-31。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "BCA 蛋白浓度测定试剂盒",
+    "brand": "Beyotime",
+    "sku": "P0012S",
+    "kind": "试剂盒",
+    "aliases": [
+      "BCA 蛋白定量试剂盒",
+      "BCA 蛋白检测试剂盒",
+      "BCA protein assay kit",
+      "BCA 试剂盒",
+      "总蛋白定量",
+      "碧云天"
+    ],
+    "url": "https://beyotime.com/goods.do?lcode3=001002006&method=lcode3",
+    "packs": [
+      {
+        "size": "200 次",
+        "price": 172,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "比色法"
+    ],
+    "note": "常规型小包装。核对货号末尾 S，与 500 次装分开记录。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "BCA 蛋白浓度测定试剂盒（增强型）",
+    "brand": "Beyotime",
+    "sku": "P0010",
+    "kind": "试剂盒",
+    "aliases": [
+      "BCA 蛋白定量试剂盒",
+      "BCA 蛋白检测试剂盒",
+      "BCA protein assay kit",
+      "BCA 试剂盒",
+      "总蛋白定量",
+      "碧云天"
+    ],
+    "url": "https://beyotime.com/goods.do?lcode3=001002006&method=lcode3",
+    "packs": [
+      {
+        "size": "500 次",
+        "price": 375,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "比色法"
+    ],
+    "note": "增强型。先核对说明书中的样品兼容性和检测范围。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Bradford 蛋白浓度测定试剂盒",
+    "brand": "Beyotime",
+    "sku": "P0006",
+    "kind": "试剂盒",
+    "aliases": [
+      "Bradford protein assay kit",
+      "考马斯亮蓝法",
+      "Bradford 蛋白定量试剂盒",
+      "总蛋白定量",
+      "碧云天"
+    ],
+    "url": "https://beyotime.com/goods.do?lcode3=001002006&method=lcode3",
+    "packs": [
+      {
+        "size": "1000 次",
+        "price": 120,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "比色法"
+    ],
+    "note": "考马斯亮蓝法。比较不同定量方法前请核对样品基质。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Pierce 去污剂兼容型 Bradford 检测试剂盒",
+    "brand": "Thermo Fisher",
+    "sku": "23246",
+    "kind": "试剂盒",
+    "aliases": [
+      "Bradford 蛋白定量试剂盒",
+      "Pierce Bradford protein assay kit",
+      "Detergent Compatible Bradford Assay Kit",
+      "考马斯亮蓝法",
+      "Thermo Scientific",
+      "Pierce",
+      "赛默飞",
+      "Thermo Fisher Scientific"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/cn/zh/23246",
+    "packs": [
+      {
+        "size": "300 次试管检测",
+        "price": 2300,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "比色法"
+    ],
+    "note": "可用于微孔板或试管。随盒有白蛋白标准品。试管次数不能当成微孔板次数。目录原价另有网页优惠 ¥1,668，页面显示至 2026-12-31。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Pierce Micro BCA 蛋白检测试剂盒",
+    "brand": "Thermo Fisher",
+    "sku": "23235",
+    "kind": "试剂盒",
+    "aliases": [
+      "Micro BCA",
+      "Micro BCA 蛋白定量试剂盒",
+      "Micro BCA Protein Assay Kit",
+      "微量 BCA 蛋白定量试剂盒",
+      "微量 BCA",
+      "Thermo Scientific",
+      "Pierce",
+      "赛默飞",
+      "Thermo Fisher Scientific"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/cn/zh/23235",
+    "packs": [
+      {
+        "size": "500 mL",
+        "price": 3021,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "比色法"
+    ],
+    "note": "面向低浓度蛋白溶液，与常规 BCA 23225 分开核对。官网另列飞享价 ¥2,252，页面显示至 2026-12-31。样品中还原剂、螯合剂等可能影响读数。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "微量 BCA 蛋白定量试剂盒",
+    "brand": "CWBIO",
+    "sku": "CW2011S",
+    "kind": "试剂盒",
+    "aliases": [
+      "Micro BCA",
+      "Micro BCA 蛋白定量试剂盒",
+      "Micro BCA Protein Assay Kit",
+      "微量 BCA 蛋白定量试剂盒",
+      "微量 BCA",
+      "康为世纪"
+    ],
+    "url": "https://www.cwbio.com/product/detail/id/10290",
+    "packs": [
+      {
+        "size": "1600 微孔板次或 50 管次",
+        "price": 398,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "比色法"
+    ],
+    "note": "两种次数是同一包装在不同读数方式下的标称容量，不得相加。比较成本须先确认检测方式及本款适用范围。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Micro Bicinchoninic Acid (BCA) Protein Assay",
+    "brand": "G-Biosciences",
+    "sku": "786-572",
+    "kind": "试剂盒",
+    "aliases": [
+      "Micro BCA",
+      "Micro BCA 蛋白定量试剂盒",
+      "Micro BCA Protein Assay Kit",
+      "微量 BCA 蛋白定量试剂盒",
+      "微量 BCA",
+      "G Biosciences"
+    ],
+    "url": "https://www.gbiosciences.com/Protein-Quantification-Assays/Micro-Bicinchoninic-Acid-BCA-Protein-Assay",
+    "packs": [
+      {
+        "size": "500 assays / 3300 micro-assays",
+        "price": 289,
+        "currency": "USD",
+        "region": "US"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "比色法"
+    ],
+    "note": "美国页面的标准版公开标价。包装对应两种测定方式，不能将不同地区、币种或检测方式的单价直接排序。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "BSA 蛋白标准（5 mg/mL）",
+    "brand": "Beyotime",
+    "sku": "P0007",
+    "kind": "试剂",
+    "aliases": [
+      "BSA 标准品",
+      "BSA 蛋白标准品",
+      "牛血清白蛋白标准品",
+      "Bovine serum albumin standard",
+      "BSA standard",
+      "碧云天"
+    ],
+    "url": "https://beyotime.com/goods.do?lcode3=001002006&method=lcode3",
+    "packs": [
+      {
+        "size": "1 mL",
+        "price": 23.5,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "标准品"
+    ],
+    "note": "核对标准品标称浓度，并确认所购定量试剂盒是否已包含标准品。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Pierce 牛血清白蛋白标准安瓿（2 mg/mL）",
+    "brand": "Thermo Fisher",
+    "sku": "23209",
+    "kind": "试剂",
+    "aliases": [
+      "BSA 标准品",
+      "BSA 蛋白标准品",
+      "牛血清白蛋白标准品",
+      "Bovine serum albumin standard",
+      "BSA standard",
+      "Thermo Scientific",
+      "Pierce",
+      "赛默飞",
+      "Thermo Fisher Scientific"
+    ],
+    "url": "https://www.thermofisher.com/order/catalog/product/jp/ja/23209",
+    "packs": [
+      {
+        "size": "10 × 1 mL",
+        "price": 18200,
+        "currency": "JPY",
+        "region": "JP"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "标准品"
+    ],
+    "note": "日本站日元目录价。安瓿包装，核对中国区供应情况和本地价格。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "GAPDH 小鼠单克隆抗体",
+    "brand": "Beyotime",
+    "sku": "AF0006",
+    "kind": "抗体",
+    "aliases": [
+      "GAPDH 抗体",
+      "内参抗体",
+      "GAPDH antibody",
+      "甘油醛-3-磷酸脱氢酶",
+      "Western blot",
+      "碧云天"
+    ],
+    "url": "https://beyotime.com/goods.do?lcode=001005003001&method=lcode",
+    "packs": [
+      {
+        "size": "100 μL",
+        "price": 449,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "WB"
+    ],
+    "note": "厂商列为 WB 内参候选。选用前应确认目标样品中内参表达是否稳定。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "GAPDH 小鼠单克隆抗体（1E6D9）",
+    "brand": "Proteintech",
+    "sku": "60004-1-Ig",
+    "kind": "抗体",
+    "aliases": [
+      "GAPDH 抗体",
+      "内参抗体",
+      "GAPDH antibody",
+      "甘油醛-3-磷酸脱氢酶",
+      "Western blot",
+      "1E6D9",
+      "三鹰",
+      "武汉三鹰"
+    ],
+    "url": "https://www.ptglab.com/products/GAPDH-Antibody-60004-1-Ig.htm",
+    "packs": [
+      {
+        "size": "150 μL",
+        "price": null,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "WB",
+      "IHC",
+      "IF/ICC",
+      "IP",
+      "ELISA",
+      "FC (Intra)"
+    ],
+    "note": "克隆 1E6D9。规格取自厂商说明书，国内价格待询。各应用的验证范围请逐项核对。",
+    "checked": "2026-12-18",
+    "rrid": "AB_2107436"
+  },
+  {
+    "name": "β-Actin 小鼠单克隆抗体",
+    "brand": "Beyotime",
+    "sku": "AF0003",
+    "kind": "抗体",
+    "aliases": [
+      "β-actin 抗体",
+      "β actin",
+      "beta-actin",
+      "beta actin antibody",
+      "ACTB",
+      "β-肌动蛋白",
+      "内参抗体",
+      "Western blot",
+      "碧云天"
+    ],
+    "url": "https://beyotime.com/goods.do?lcode=001005003001&method=lcode",
+    "packs": [
+      {
+        "size": "100 μL",
+        "price": 446,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "WB"
+    ],
+    "note": "厂商列为 WB 内参候选。请核对目标蛋白和抗体特异性，区分不同肌动蛋白亚型。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "β-Actin 小鼠单克隆抗体（2D4H5）",
+    "brand": "Proteintech",
+    "sku": "66009-1-Ig",
+    "kind": "抗体",
+    "aliases": [
+      "β-actin 抗体",
+      "β actin",
+      "beta-actin",
+      "beta actin antibody",
+      "ACTB",
+      "β-肌动蛋白",
+      "内参抗体",
+      "Western blot",
+      "2D4H5",
+      "三鹰",
+      "武汉三鹰"
+    ],
+    "url": "https://www.ptglab.com/products/Pan-Actin-Antibody-66009-1-Ig.htm",
+    "packs": [
+      {
+        "size": "150 μL",
+        "price": null,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "WB",
+      "IHC",
+      "IF/ICC",
+      "IF-P",
+      "IP",
+      "ELISA",
+      "FC (Intra)"
+    ],
+    "note": "克隆 2D4H5。规格取自厂商说明书，国内价格待询。分开查看厂商验证与论文使用记录。",
+    "checked": "2026-12-18",
+    "rrid": "AB_2687938"
+  },
+  {
+    "name": "ATP 检测试剂盒",
+    "brand": "Beyotime",
+    "sku": "S0026",
+    "kind": "试剂盒",
+    "aliases": [
+      "ATP 试剂盒",
+      "ATP 检测试剂盒",
+      "ATP 含量测定",
+      "ATP assay kit",
+      "ATP determination kit",
+      "碧云天"
+    ],
+    "url": "https://beyotime.com/goods.do?lcode3=001004001&method=lcode3",
+    "packs": [
+      {
+        "size": "200 次",
+        "price": 1065,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "ATP 检测"
+    ],
+    "note": "常规型。核对样品适用范围与读数设备要求。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Invitrogen ATP 含量测定试剂盒",
+    "brand": "Thermo Fisher",
+    "sku": "A22066",
+    "kind": "试剂盒",
+    "aliases": [
+      "ATP 试剂盒",
+      "ATP 检测试剂盒",
+      "ATP 含量测定",
+      "ATP assay kit",
+      "ATP determination kit",
+      "Invitrogen",
+      "赛默飞",
+      "Thermo Fisher Scientific"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/cn/zh/A22066",
+    "packs": [
+      {
+        "size": "1 盒（200–1000 次）",
+        "price": 5573,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "ATP 检测",
+      "发光法"
+    ],
+    "note": "厂商标称检测次数为范围。此处列原价，官网另列飞享价 ¥4,069，截至 2026-12-31。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "增强型 ATP 检测试剂盒",
+    "brand": "Beyotime",
+    "sku": "S0027",
+    "kind": "试剂盒",
+    "aliases": [
+      "ATP 试剂盒",
+      "ATP 检测试剂盒",
+      "ATP 含量测定",
+      "ATP assay kit",
+      "ATP determination kit",
+      "碧云天"
+    ],
+    "url": "https://beyotime.com/goods.do?lcode3=001004001&method=lcode3",
+    "packs": [
+      {
+        "size": "200 次",
+        "price": 1407,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "ATP 检测"
+    ],
+    "note": "增强型。相同标称次数不代表两种产品的适用范围相同。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "BeyoGold 无菌盒装吸头（1–200 μL）",
+    "brand": "Beyotime",
+    "sku": "FTIP620-10bxs",
+    "kind": "耗材",
+    "aliases": [
+      "移液器吸头",
+      "枪头",
+      "移液枪头",
+      "移液吸头",
+      "pipette tips",
+      "200 µL",
+      "200 μL",
+      "碧云天"
+    ],
+    "url": "https://beyotime.com/goods.do?lcode3=003001002&method=lcode3",
+    "packs": [
+      {
+        "size": "96 支 × 10 盒",
+        "price": 120,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "移液"
+    ],
+    "note": "黄色盒装。此处列整箱原价，采集时页面另列促销价 ¥88，未核实有效期。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Finntip 带滤芯移液器吸头（200 μL）",
+    "brand": "Thermo Fisher",
+    "sku": "94052300",
+    "kind": "耗材",
+    "aliases": [
+      "移液器吸头",
+      "枪头",
+      "移液枪头",
+      "移液吸头",
+      "pipette tips",
+      "200 µL",
+      "200 μL",
+      "Thermo Scientific",
+      "滤芯吸头",
+      "filter tips",
+      "赛默飞",
+      "Thermo Fisher Scientific"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/94052300",
+    "packs": [
+      {
+        "size": "960 支",
+        "price": 1061.24,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "移液"
+    ],
+    "note": "常规长度款，请先核对移液器型号。此处列原价，官网另列飞享价 ¥424.50，截至 2026-12-31。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "96 孔板（平底带盖）",
+    "brand": "Beyotime",
+    "sku": "FPT010",
+    "kind": "耗材",
+    "aliases": [
+      "96孔板",
+      "96孔微孔板",
+      "微孔板",
+      "96-well plate",
+      "96-well microplate",
+      "碧云天"
+    ],
+    "url": "https://beyotime.com/goods.do?lcode3=003001003&method=hc_lcode3",
+    "packs": [
+      {
+        "size": "1 个",
+        "price": 5.7,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "微孔板"
+    ],
+    "note": "核对板材、透光性与读板仪兼容性。目录仅确认孔数、底型和带盖。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "咖啡因（ReagentPlus）",
+    "brand": "Sigma-Aldrich",
+    "sku": "C0750",
+    "kind": "小分子",
+    "aliases": [
+      "咖啡因",
+      "咖啡碱",
+      "Caffeine",
+      "58-08-2",
+      "1,3,7-Trimethylxanthine",
+      "C0750-5G",
+      "C0750-100G",
+      "C0750-500G",
+      "C0750-1KG",
+      "西格玛",
+      "Merck",
+      "默克",
+      "Sigma Aldrich"
+    ],
+    "url": "https://www.sigmaaldrich.com/US/en/product/sial/c0750",
+    "packs": [
+      {
+        "size": "5 g",
+        "price": 32.4,
+        "currency": "USD",
+        "region": "US"
+      },
+      {
+        "size": "100 g",
+        "price": 65.7,
+        "currency": "USD",
+        "region": "US"
+      },
+      {
+        "size": "500 g",
+        "price": 220,
+        "currency": "USD",
+        "region": "US"
+      },
+      {
+        "size": "1 kg",
+        "price": 377,
+        "currency": "USD",
+        "region": "US"
+      }
+    ],
+    "applications": [
+      "研究试剂"
+    ],
+    "note": "美国站粉末试剂。相同 CAS 号可有多种等级，选购时核对等级和批次证书。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "咖啡因（TraceCERT 有证标准物质）",
+    "brand": "Sigma-Aldrich",
+    "sku": "56396",
+    "kind": "小分子",
+    "aliases": [
+      "咖啡因",
+      "咖啡碱",
+      "Caffeine",
+      "58-08-2",
+      "1,3,7-Trimethylxanthine",
+      "56396-100MG",
+      "CRM",
+      "西格玛",
+      "Merck",
+      "默克",
+      "Sigma Aldrich"
+    ],
+    "url": "https://www.sigmaaldrich.com/US/en/product/sial/56396",
+    "packs": [
+      {
+        "size": "100 mg",
+        "price": 147,
+        "currency": "USD",
+        "region": "US"
+      }
+    ],
+    "applications": [
+      "分析标准品"
+    ],
+    "note": "美国站认证标准物质。查看对应批次的证书及适用范围，避免与普通粉末试剂混淆。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "蛋白酶抑制剂混合物（通用型）",
+    "brand": "Beyotime",
+    "sku": "P1005",
+    "kind": "抑制剂",
+    "aliases": [
+      "蛋白酶抑制剂混合物",
+      "蛋白酶抑制剂鸡尾酒",
+      "Protease inhibitor cocktail",
+      "碧云天"
+    ],
+    "url": "https://r.beyotime.com/goods.do?lcode=001002004002&method=lcode",
+    "packs": [
+      {
+        "size": "1 mL",
+        "price": 307,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "蛋白样品保护"
+    ],
+    "note": "通用型。确认是否需要无 EDTA 或质谱兼容版本。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "蛋白酶抑制剂混合物（哺乳动物样品）",
+    "brand": "Sigma-Aldrich",
+    "sku": "P8340",
+    "kind": "抑制剂",
+    "aliases": [
+      "蛋白酶抑制剂混合物",
+      "蛋白酶抑制剂鸡尾酒",
+      "Protease inhibitor cocktail",
+      "P8340-1ML",
+      "P8340-5ML",
+      "西格玛",
+      "Merck",
+      "默克",
+      "Sigma Aldrich"
+    ],
+    "url": "https://www.sigmaaldrich.com/US/en/product/sigma/p8340",
+    "packs": [
+      {
+        "size": "1 mL",
+        "price": 116,
+        "currency": "USD",
+        "region": "US"
+      },
+      {
+        "size": "5 mL",
+        "price": 411,
+        "currency": "USD",
+        "region": "US"
+      }
+    ],
+    "applications": [
+      "蛋白样品保护"
+    ],
+    "note": "美国站液体制剂。核对样品类别与溶剂兼容性。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "cOmplete 蛋白酶抑制剂混合物",
+    "brand": "Roche",
+    "sku": "CO-RO",
+    "kind": "抑制剂",
+    "aliases": [
+      "蛋白酶抑制剂混合物",
+      "蛋白酶抑制剂鸡尾酒",
+      "Protease inhibitor cocktail",
+      "11697498001",
+      "11836145001",
+      "罗氏",
+      "Sigma-Aldrich"
+    ],
+    "url": "https://www.sigmaaldrich.com/US/en/product/roche/coro",
+    "packs": [
+      {
+        "size": "20 片",
+        "price": 542,
+        "currency": "USD",
+        "region": "US"
+      },
+      {
+        "size": "3 × 20 片",
+        "price": 1330,
+        "currency": "USD",
+        "region": "US"
+      }
+    ],
+    "applications": [
+      "蛋白样品保护"
+    ],
+    "note": "美国 Sigma-Aldrich 站销售。两款包装订货号分别为 11697498001 和 11836145001。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "CellTiter-Glo ATP 发光法细胞活力检测试剂盒",
+    "brand": "Promega",
+    "sku": "G7570",
+    "kind": "试剂盒",
+    "aliases": [
+      "CellTiter Glo",
+      "CellTiter-Glo Luminescent Cell Viability Assay",
+      "CTG",
+      "ATP 发光法细胞活性检测试剂",
+      "细胞活力试剂盒",
+      "细胞活性检测",
+      "细胞活力检测",
+      "ATP 检测试剂盒",
+      "普洛麦格"
+    ],
+    "url": "https://www.promega.com/products/cell-health-assays/cell-viability-and-cytotoxicity-assays/celltiter_glo-luminescent-cell-viability-assay/",
+    "packs": [
+      {
+        "size": "10 mL",
+        "price": null,
+        "currency": "USD",
+        "region": "US"
+      }
+    ],
+    "applications": [
+      "细胞活力",
+      "ATP 检测",
+      "发光法"
+    ],
+    "note": "以 ATP 发光信号反映细胞代谢活性。原版 10 mL 装，区别于 2.0 版，官网价格待询。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "阿司匹林（Aspirin）",
+    "brand": "Selleck",
+    "sku": "S3017",
+    "kind": "抑制剂",
+    "aliases": [
+      "Aspirin",
+      "ASA",
+      "乙酰水杨酸",
+      "Acetylsalicylic acid",
+      "50-78-2",
+      "阿司匹林",
+      "Selleck Chemicals",
+      "Selleckchem",
+      "NSC 27223",
+      "COX 抑制剂",
+      "小分子药物"
+    ],
+    "url": "https://www.selleckchem.com/products/aspirin-acetylsalicylic-acid/cas-number.html",
+    "packs": [
+      {
+        "size": "50 mg",
+        "price": 147,
+        "currency": "USD",
+        "region": "US"
+      },
+      {
+        "size": "1 g",
+        "price": 670,
+        "currency": "USD",
+        "region": "US"
+      }
+    ],
+    "applications": [
+      "环氧合酶研究"
+    ],
+    "note": "研究用小分子，CAS 50-78-2。用于质量控制时应另核对所需标准品及证书。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "阿司匹林（USP 药典标准品）",
+    "brand": "USP",
+    "sku": "1044006",
+    "kind": "小分子",
+    "aliases": [
+      "Aspirin",
+      "ASA",
+      "乙酰水杨酸",
+      "Acetylsalicylic acid",
+      "50-78-2",
+      "阿司匹林",
+      "Sigma-Aldrich",
+      "默克",
+      "Merck",
+      "1044006-500MG",
+      "美国药典",
+      "药物标准品"
+    ],
+    "url": "https://www.sigmaaldrich.com/US/en/product/usp/1044006",
+    "packs": [
+      {
+        "size": "500 mg",
+        "price": 455,
+        "currency": "USD",
+        "region": "US"
+      }
+    ],
+    "applications": [
+      "药典标准品",
+      "质量控制"
+    ],
+    "note": "美国 Sigma-Aldrich 站销售。按药典标准品识别，批次和证书需与对应检测项目相符。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "布洛芬（Ibuprofen 药用二级标准品）",
+    "brand": "Supelco",
+    "sku": "PHR1004",
+    "kind": "小分子",
+    "aliases": [
+      "Sigma-Aldrich",
+      "默克",
+      "Merck",
+      "Ibuprofen",
+      "布洛芬",
+      "15687-27-1",
+      "PHR1004-1G",
+      "药物标准品",
+      "有证标准物质"
+    ],
+    "url": "https://www.sigmaaldrich.com/US/en/product/sial/phr1004",
+    "packs": [
+      {
+        "size": "1 g",
+        "price": 122,
+        "currency": "USD",
+        "region": "US"
+      }
+    ],
+    "applications": [
+      "分析标准品",
+      "质量控制"
+    ],
+    "note": "美国 Sigma-Aldrich 站销售。CAS 15687-27-1，选型时区分不同立体异构体和盐型。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "对乙酰氨基酚（Acetaminophen 药用二级标准品）",
+    "brand": "Supelco",
+    "sku": "PHR1005",
+    "kind": "小分子",
+    "aliases": [
+      "Sigma-Aldrich",
+      "默克",
+      "Merck",
+      "对乙酰氨基酚",
+      "扑热息痛",
+      "Acetaminophen",
+      "APAP",
+      "Paracetamol",
+      "103-90-2",
+      "PHR1005-1G",
+      "PHR1005-10G",
+      "药物标准品",
+      "有证标准物质"
+    ],
+    "url": "https://www.sigmaaldrich.com/US/en/product/sial/phr1005",
+    "packs": [
+      {
+        "size": "1 g",
+        "price": 125,
+        "currency": "USD",
+        "region": "US"
+      },
+      {
+        "size": "10 g",
+        "price": 730,
+        "currency": "USD",
+        "region": "US"
+      }
+    ],
+    "applications": [
+      "分析标准品",
+      "质量控制"
+    ],
+    "note": "美国 Sigma-Aldrich 站销售。CAS 103-90-2，按证书核对标准物质等级及批次。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "乙酰唑胺（Acetazolamide）",
+    "brand": "Selleck",
+    "sku": "S4506",
+    "kind": "抑制剂",
+    "aliases": [
+      "乙酰唑胺",
+      "Acetazolamide",
+      "Diamox",
+      "59-66-5",
+      "Selleck Chemicals",
+      "Selleckchem",
+      "碳酸酐酶抑制剂",
+      "小分子药物"
+    ],
+    "url": "https://www.selleckchem.com/products/acetazolamide/cas-number.html",
+    "packs": [
+      {
+        "size": "50 mg",
+        "price": 147,
+        "currency": "USD",
+        "region": "US"
+      },
+      {
+        "size": "200 mg",
+        "price": 297,
+        "currency": "USD",
+        "region": "US"
+      }
+    ],
+    "applications": [
+      "碳酸酐酶研究"
+    ],
+    "note": "研究用小分子，CAS 59-66-5。应分别核对乙酰唑胺和乙酰唑胺钠的货号。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Pierce BCA 蛋白检测试剂盒（500 mL）",
+    "brand": "Thermo Fisher",
+    "sku": "23227",
+    "kind": "试剂盒",
+    "aliases": [
+      "BCA 蛋白定量试剂盒",
+      "BCA 蛋白检测试剂盒",
+      "BCA protein assay kit",
+      "BCA 试剂盒",
+      "总蛋白定量",
+      "Thermo Scientific",
+      "Pierce",
+      "赛默飞",
+      "Thermo Fisher Scientific"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/cn/zh/23227",
+    "packs": [
+      {
+        "size": "500 mL",
+        "price": 1919,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "蛋白定量",
+      "比色法"
+    ],
+    "note": "含 BSA 标准品。与 23225 包装不同，按完整货号分别核价。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Finntip 带滤芯移液器吸头（10 μL，3.2 cm）",
+    "brand": "Thermo Fisher",
+    "sku": "94052000",
+    "kind": "耗材",
+    "aliases": [
+      "移液器吸头",
+      "枪头",
+      "移液枪头",
+      "移液吸头",
+      "pipette tips",
+      "Thermo Scientific",
+      "滤芯吸头",
+      "filter tips",
+      "赛默飞",
+      "Thermo Fisher Scientific",
+      "10 μL",
+      "10 uL",
+      "3.2 cm"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/94052000",
+    "packs": [
+      {
+        "size": "960 支",
+        "price": 1854.61,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "移液"
+    ],
+    "note": "每箱 960 支。下单前核对吸头长度、移液器型号和整包装数量。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Finntip 带滤芯移液器吸头（10 μL，5.2 cm）",
+    "brand": "Thermo Fisher",
+    "sku": "94052100",
+    "kind": "耗材",
+    "aliases": [
+      "移液器吸头",
+      "枪头",
+      "移液枪头",
+      "移液吸头",
+      "pipette tips",
+      "Thermo Scientific",
+      "滤芯吸头",
+      "filter tips",
+      "赛默飞",
+      "Thermo Fisher Scientific",
+      "10 μL",
+      "10 uL",
+      "5.2 cm"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/94052100",
+    "packs": [
+      {
+        "size": "960 支",
+        "price": 942.04,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "移液"
+    ],
+    "note": "每箱 960 支。下单前核对吸头长度、移液器型号和整包装数量。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Finntip 带滤芯移液器吸头（100 μL，5.2 cm）",
+    "brand": "Thermo Fisher",
+    "sku": "94052200",
+    "kind": "耗材",
+    "aliases": [
+      "移液器吸头",
+      "枪头",
+      "移液枪头",
+      "移液吸头",
+      "pipette tips",
+      "Thermo Scientific",
+      "滤芯吸头",
+      "filter tips",
+      "赛默飞",
+      "Thermo Fisher Scientific",
+      "100 μL",
+      "100 uL",
+      "5.2 cm"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/94052200",
+    "packs": [
+      {
+        "size": "960 支",
+        "price": 1854.61,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "移液"
+    ],
+    "note": "每箱 960 支。下单前核对吸头长度、移液器型号和整包装数量。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Finntip 带滤芯移液器吸头（300 μL，5.2 cm）",
+    "brand": "Thermo Fisher",
+    "sku": "94052350",
+    "kind": "耗材",
+    "aliases": [
+      "移液器吸头",
+      "枪头",
+      "移液枪头",
+      "移液吸头",
+      "pipette tips",
+      "Thermo Scientific",
+      "滤芯吸头",
+      "filter tips",
+      "赛默飞",
+      "Thermo Fisher Scientific",
+      "300 μL",
+      "300 uL",
+      "5.2 cm"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/94052350",
+    "packs": [
+      {
+        "size": "960 支",
+        "price": 1184.28,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "移液"
+    ],
+    "note": "每箱 960 支。下单前核对吸头长度、移液器型号和整包装数量。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Finntip 带滤芯移液器吸头（1000 μL，7.1 cm）",
+    "brand": "Thermo Fisher",
+    "sku": "94052410",
+    "kind": "耗材",
+    "aliases": [
+      "移液器吸头",
+      "枪头",
+      "移液枪头",
+      "移液吸头",
+      "pipette tips",
+      "Thermo Scientific",
+      "滤芯吸头",
+      "filter tips",
+      "赛默飞",
+      "Thermo Fisher Scientific",
+      "1000 μL",
+      "1000 uL",
+      "7.1 cm"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/94052410",
+    "packs": [
+      {
+        "size": "960 支",
+        "price": 1462.41,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "移液"
+    ],
+    "note": "每箱 960 支。下单前核对吸头长度、移液器型号和整包装数量。",
+    "checked": "2026-12-18"
+  },
+  {
+    "name": "Finntip 带滤芯移液器吸头（5 mL，14.7 cm）",
+    "brand": "Thermo Fisher",
+    "sku": "94052550",
+    "kind": "耗材",
+    "aliases": [
+      "移液器吸头",
+      "枪头",
+      "移液枪头",
+      "移液吸头",
+      "pipette tips",
+      "Thermo Scientific",
+      "滤芯吸头",
+      "filter tips",
+      "赛默飞",
+      "Thermo Fisher Scientific",
+      "5 mL",
+      "5 mL",
+      "14.7 cm"
+    ],
+    "url": "https://www.thermofisher.cn/order/catalog/product/94052550",
+    "packs": [
+      {
+        "size": "270 支",
+        "price": 3222.17,
+        "currency": "CNY",
+        "region": "CN"
+      }
+    ],
+    "applications": [
+      "移液"
+    ],
+    "note": "每箱 270 支。下单前核对吸头长度、移液器型号和整包装数量。",
+    "checked": "2026-12-18"
+  }
+]

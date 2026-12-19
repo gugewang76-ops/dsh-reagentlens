@@ -1,0 +1,17 @@
+/node_modules/
+/build/
+/.host-test/
+/.env
+.env.*
+*.log
+*.sqlite*
+*.db
+*.db-*
+*.tgz
+*.csv
+*.pem
+*.key
+**/connection.json
+**/pending/
+.DS_Store
+Thumbs.db

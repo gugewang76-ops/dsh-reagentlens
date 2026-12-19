@@ -1,0 +1,117 @@
+{
+  "name": "dsh-reagentlens",
+  "version": "0.5.3",
+  "type": "module",
+  "description": "试剂仓库 · Reagent Warehouse for DSH. Find research antibodies by target, review validation images and references, and compare public reagent offers in China.",
+  "license": "UNLICENSED",
+  "private": true,
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "reagent",
+    "antibody",
+    "科研试剂",
+    "research-antibodies",
+    "试剂仓库"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./icon": "./assets/icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib/client.js",
+    "src/core.js",
+    "src/catalog.json",
+    "src/evidence.json",
+    "skills",
+    "locale",
+    "assets/icon.svg",
+    "assets/icon.png",
+    "PRIVACY.md",
+    "docs/catalog.md",
+    "docs/METHODS.md",
+    "src/wire.js",
+    "src/rpc.js",
+    "src/china.json",
+    "src/china.js",
+    "src/fast.js",
+    "src/prices.js",
+    "src/model.js",
+    "src/design.js",
+    "src/procure.js",
+    "src/fastsearch.js",
+    "src/commercial.json",
+    "src/cn-live.js",
+    "src/sourcing.js",
+    "src/reports.js",
+    "src/archive.js",
+    "src/warehouse-data.js",
+    "src/warehouse-pages.js",
+    "src/warehouse-web.js",
+    "src/warehouse.js",
+    "src/antibodies.js",
+    "src/ab-providers.js",
+    "src/atlas.js",
+    "src/ab-service.js",
+    "src/atlas-cards.json",
+    "src/brand-cards.json",
+    "src/ab-evidence.js",
+    "src/ab-parsers.js",
+    "src/ab-sources.js",
+    "src/ab-names.js",
+    "src/ab-genes.json",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.3 <0.4.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-react",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-gateway",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "packaging": "npm run build && npm test && npm pack --pack-destination build && node scripts/check.mjs",
+    "host": "bash scripts/host-test.sh"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "packageManager": "pnpm@11.13.1",
+  "homepage": "https://github.com/gugewang76-ops/dsh-reagentlens#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gugewang76-ops/dsh-reagentlens.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gugewang76-ops/dsh-reagentlens/issues"
+  }
+}

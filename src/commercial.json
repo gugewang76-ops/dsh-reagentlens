@@ -1,0 +1,500 @@
+{
+  "checked": "2026-12-18",
+  "authorization": {
+    "Thermo Fisher": "https://channelloa.thermofisher.com.cn/verification"
+  },
+  "phones": {
+    "Beyotime": {
+      "contact": "400-1683301 · order@beyotime.com",
+      "url": "https://r.beyotime.com/news.do?method=getSalesAd"
+    }
+  },
+  "official": {
+    "23225": {
+      "promo": 1650,
+      "condition": "网页优惠，资格另核",
+      "until": "2026-12-31"
+    },
+    "23227": {
+      "promo": 890,
+      "condition": "飞享价，资格另核",
+      "until": "2026-12-31"
+    },
+    "23235": {
+      "promo": 2252,
+      "condition": "网页优惠，资格另核",
+      "until": "2026-12-31"
+    },
+    "23246": {
+      "promo": 1668,
+      "condition": "网页优惠，资格另核",
+      "until": "2026-12-31"
+    },
+    "94052000": {
+      "promo": 741.84,
+      "condition": "飞享价，资格另核",
+      "until": "2026-12-31"
+    },
+    "94052100": {
+      "promo": 376.82,
+      "condition": "飞享价，资格另核",
+      "until": "2026-12-31"
+    },
+    "94052200": {
+      "promo": 741.84,
+      "condition": "飞享价，资格另核",
+      "until": "2026-12-31"
+    },
+    "94052300": {
+      "promo": 424.5,
+      "condition": "网页优惠，资格另核",
+      "until": "2026-12-31"
+    },
+    "94052350": {
+      "promo": 473.71,
+      "condition": "飞享价，资格另核",
+      "until": "2026-12-31"
+    },
+    "94052410": {
+      "promo": 584.96,
+      "condition": "飞享价，资格另核",
+      "until": "2026-12-31"
+    },
+    "94052550": {
+      "promo": 1288.87,
+      "condition": "飞享价，资格另核",
+      "until": "2026-12-31"
+    },
+    "A22066": {
+      "promo": 4069,
+      "condition": "网页优惠，资格另核",
+      "until": "2026-12-31"
+    },
+    "CW2011S": {
+      "stock": "现货"
+    }
+  },
+  "sellers": {
+    "baoxin": {
+      "company": "宝信生物科技（新疆）有限公司",
+      "contact": "商品页在线咨询",
+      "type": "商家商品页",
+      "coverage": "新疆，配送范围另询"
+    },
+    "simplab": {
+      "company": "北京赛谱乐仪器有限公司",
+      "contact": "010-51660436",
+      "type": "商家报价表",
+      "coverage": "北京，配送范围另询"
+    },
+    "amy": {
+      "company": "武汉艾美捷科技有限公司",
+      "contact": "400-6800-868 · sales@amyjet.com",
+      "type": "商家商品页",
+      "coverage": "中国区，配送范围另询"
+    },
+    "life": {
+      "company": "无锡莱弗思生物实验器材有限公司",
+      "contact": "400-052-8808 · info@lifesbiology.com",
+      "type": "商家商品页",
+      "coverage": "中国区，配送范围另询"
+    },
+    "zhuoyi": {
+      "company": "广州市卓一生物科技有限公司",
+      "type": "碧云商城卖家",
+      "coverage": "全国",
+      "contact": "400-168-3301 · beyomall@beyotime.com",
+      "via": "平台客服"
+    },
+    "weijia": {
+      "company": "广州威佳科技有限公司",
+      "type": "碧云商城卖家",
+      "coverage": "全国",
+      "contact": "400-168-3301 · beyomall@beyotime.com",
+      "via": "平台客服"
+    },
+    "bylc": {
+      "company": "百盈利创生物科技（北京）有限公司",
+      "province": "北京",
+      "type": "碧云商城卖家",
+      "coverage": "北京",
+      "contact": "400-168-3301 · beyomall@beyotime.com",
+      "via": "平台客服"
+    }
+  },
+  "pages": [
+    {
+      "brand": "Thermo Fisher",
+      "sku": "23225",
+      "site": "baoxin",
+      "url": "https://baoxinbio.com.cn/product/56966.html?goods_id=116071",
+      "packs": [
+        {
+          "size": "1 L",
+          "price": 3007,
+          "stock": "登录可见"
+        }
+      ]
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "94052300",
+      "site": "simplab",
+      "url": "https://spl.simplab.cn/detail-9-53-c.html",
+      "packs": [
+        {
+          "size": "960 支",
+          "price": 972
+        }
+      ],
+      "remark": "原表标注 200 μL，每盒 10 × 96 支。请复核报价有效期。"
+    },
+    {
+      "brand": "Proteintech",
+      "sku": "60004-1-Ig",
+      "site": "amy",
+      "url": "https://www.amyjet.com/products/60004-1-Ig.shtml",
+      "packs": [
+        {
+          "size": "150 μL",
+          "price": 2498
+        },
+        {
+          "size": "50 μL",
+          "price": 1078,
+          "additional": true
+        }
+      ]
+    },
+    {
+      "brand": "Sigma-Aldrich",
+      "sku": "P8340",
+      "site": "life",
+      "url": "https://www.lifesbiology.com/productview.php?id=566853",
+      "packs": [
+        {
+          "size": "1 mL",
+          "price": 937.21,
+          "stock": "现货"
+        }
+      ],
+      "code": "P8340-1ML",
+      "remark": "按商家市场价展示。页面的现货说明不保证到货日期。"
+    },
+    {
+      "brand": "Sigma-Aldrich",
+      "sku": "P8340",
+      "site": "life",
+      "url": "https://www.lifesbiology.com/productview.php?id=566975",
+      "packs": [
+        {
+          "size": "5 mL",
+          "price": 3330.71,
+          "stock": "现货"
+        }
+      ],
+      "code": "P8340-5ML",
+      "remark": "按商家市场价展示。页面的现货说明不保证到货日期。"
+    },
+    {
+      "brand": "Supelco",
+      "sku": "PHR1004",
+      "site": "life",
+      "url": "https://www.lifesbiology.com/productview.php?id=393260",
+      "packs": [
+        {
+          "size": "1 g",
+          "price": 840.82,
+          "stock": "现货"
+        }
+      ],
+      "code": "PHR1004-1G",
+      "remark": "按商家市场价展示。页面的现货说明不保证到货日期。"
+    },
+    {
+      "brand": "Promega",
+      "sku": "G7570",
+      "site": "promega",
+      "packs": [
+        {
+          "size": "10 mL",
+          "price": 837
+        }
+      ],
+      "remark": "中国区目录价，100 次规格，组分列出 1 × 10 mL。按地区联系销售。",
+      "terms": "https://minisite.promega.com.cn/other/law.html"
+    },
+    {
+      "brand": "Selleck",
+      "sku": "S3017",
+      "site": "selleck",
+      "packs": [
+        {
+          "size": "50 mg",
+          "display": 447,
+          "stock": "现货"
+        },
+        {
+          "size": "1 g",
+          "display": 1970,
+          "stock": "现货"
+        }
+      ]
+    },
+    {
+      "brand": "Selleck",
+      "sku": "S4506",
+      "site": "selleck",
+      "packs": [
+        {
+          "size": "50 mg",
+          "display": 795.29,
+          "stock": "现货"
+        },
+        {
+          "size": "200 mg",
+          "display": 2432.5,
+          "stock": "现货"
+        }
+      ]
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "23225",
+      "site": "zhuoyi",
+      "url": "https://mall.beyotime.com/portal.do?method=to_goods_detail&skuid=S01910426&merchantCode=3011969040",
+      "packs": [
+        {
+          "size": "1 L",
+          "lead": "1周内",
+          "stock": "999",
+          "locked": true
+        }
+      ]
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "23225",
+      "site": "weijia",
+      "url": "https://mall.beyotime.com/portal.do?method=to_goods_detail&skuid=S04820100&merchantCode=whiga22",
+      "packs": [
+        {
+          "size": "1 L",
+          "lead": "一周",
+          "stock": "9999",
+          "locked": true
+        }
+      ]
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "23235",
+      "site": "zhuoyi",
+      "url": "https://mall.beyotime.com/portal.do?merchantCode=3011969040&method=to_goods_detail&skuid=S01910639",
+      "packs": [
+        {
+          "size": "500 mL",
+          "lead": "1周内",
+          "stock": "999",
+          "locked": true
+        }
+      ]
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "A22066",
+      "site": "zhuoyi",
+      "url": "https://mall.beyotime.com/portal.do?method=to_goods_detail&skuid=S01910673&merchantCode=3011969040",
+      "packs": [
+        {
+          "size": "1 盒（200–1000 次）",
+          "lead": "1周内",
+          "stock": "999",
+          "locked": true
+        }
+      ]
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "23246",
+      "site": "zhuoyi",
+      "url": "https://mall.beyotime.com/portal.do?method=to_goods_detail&skuid=S01911276&merchantCode=3011969040",
+      "packs": [
+        {
+          "size": "300 次试管检测",
+          "lead": "1周内",
+          "stock": "999",
+          "locked": true
+        }
+      ]
+    },
+    {
+      "brand": "Promega",
+      "sku": "G7570",
+      "site": "bylc",
+      "url": "https://mall.beyotime.com/portal.do?method=to_goods_detail&skuid=S05895789&merchantCode=bylc1217",
+      "packs": [
+        {
+          "size": "10 mL",
+          "lead": "现货",
+          "stock": "100",
+          "locked": true
+        }
+      ]
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "23227",
+      "site": "baoxin",
+      "url": "https://baoxinbio.com.cn/product/56966.html",
+      "packs": [
+        {
+          "size": "500 mL",
+          "price": 1868,
+          "stock": "登录可见"
+        }
+      ],
+      "remark": "同页还有 1 L 包装。请选择 23227 这一行复核 500 mL 价格。"
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "94052000",
+      "site": "simplab",
+      "url": "https://spl.simplab.cn/detail-9-53-c.html",
+      "packs": [
+        {
+          "size": "960 支",
+          "price": 1699
+        }
+      ],
+      "remark": "原表标注 10 μL，10 × 96 支。请按货号核对报价有效期及整包装。"
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "94052100",
+      "site": "simplab",
+      "url": "https://spl.simplab.cn/detail-9-53-c.html",
+      "packs": [
+        {
+          "size": "960 支",
+          "price": 863
+        }
+      ],
+      "remark": "原表标注 10 μL，10 × 96 支。请按货号核对报价有效期及整包装。"
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "94052200",
+      "site": "simplab",
+      "url": "https://spl.simplab.cn/detail-9-53-c.html",
+      "packs": [
+        {
+          "size": "960 支",
+          "price": 1699
+        }
+      ],
+      "remark": "原表标注 100 μL，10 × 96 支。请按货号核对报价有效期及整包装。"
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "94052350",
+      "site": "simplab",
+      "url": "https://spl.simplab.cn/detail-9-53-c.html",
+      "packs": [
+        {
+          "size": "960 支",
+          "price": 1085
+        }
+      ],
+      "remark": "原表标注 300 μL，10 × 96 支。请按货号核对报价有效期及整包装。"
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "94052410",
+      "site": "simplab",
+      "url": "https://spl.simplab.cn/detail-9-53-c.html",
+      "packs": [
+        {
+          "size": "960 支",
+          "price": 1339
+        }
+      ],
+      "remark": "原表标注 1000 μL，10 × 96 支。请按货号核对报价有效期及整包装。"
+    },
+    {
+      "brand": "Thermo Fisher",
+      "sku": "94052550",
+      "site": "simplab",
+      "url": "https://spl.simplab.cn/detail-9-53-c.html",
+      "packs": [
+        {
+          "size": "270 支",
+          "price": 2951
+        }
+      ],
+      "remark": "原表标注 5 mL，5 × 54 支。请按货号核对报价有效期及整包装。"
+    }
+  ],
+  "companies": {
+    "广州威佳科技有限公司": {
+      "contact": "020-84224925",
+      "url": "https://www.chemicalbook.com/supplier/19638122/",
+      "kind": "第三方企业名录，待确认"
+    },
+    "北京照生莱博商贸有限公司": {
+      "contact": "010-82349466 · order@ulab360.net",
+      "url": "https://www.bjlalb.com.cn/contact_complex.aspx?nid=7",
+      "kind": "企业官网"
+    },
+    "武汉天源慧达生物科技有限公司": {
+      "contact": "027-87821252 · 027-87830439",
+      "url": "https://www.tybio.com.cn/",
+      "kind": "企业官网"
+    },
+    "南京厚百生物科技有限公司": {
+      "contact": "025-52333444",
+      "url": "https://www.rhinobio.com/index.php?a=show&c=index&catid=138&id=7&m=content",
+      "kind": "其他品牌名录"
+    },
+    "天津市莱博科技有限公司": {
+      "contact": "022-58193915",
+      "url": "https://www.bio-techne.com/cn/distributors/novus",
+      "kind": "其他品牌名录"
+    },
+    "广州真知生物科技有限公司": {
+      "contact": "020-38385160",
+      "url": "https://www.bio-techne.com/cn/distributors/novus",
+      "kind": "其他品牌名录"
+    },
+    "杭州浩克生物技术有限公司": {
+      "contact": "0571-86783510",
+      "url": "https://www.haokebio.com/pages/448",
+      "kind": "企业官网"
+    },
+    "无锡莱弗思生物实验器材有限公司": {
+      "contact": "400-052-8808 · info@lifesbiology.com",
+      "url": "https://www.lifesbiology.com/productview.php?id=566853",
+      "kind": "企业商城"
+    },
+    "云南泽浩商贸有限公司": {
+      "contact": "400-8700-545",
+      "url": "https://www.cellcook.com/contact/dealer_p2.html",
+      "kind": "其他品牌名录"
+    },
+    "长沙维世尔生物科技有限公司": {
+      "contact": "0731-88887755",
+      "url": "https://www.wellbiology.com/",
+      "kind": "企业官网"
+    },
+    "安徽省鑫源祥生物技术有限公司": {
+      "contact": "0551-64671471 · ah@xinyuanxiang.com.cn",
+      "url": "https://www.bokunbio.com/col.jsp?id=104",
+      "kind": "其他品牌名录"
+    },
+    "百盈利创生物科技（北京）有限公司": {
+      "contact": "010-88636853",
+      "url": "https://www.biobying.com/",
+      "kind": "企业官网"
+    }
+  }
+}

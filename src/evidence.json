@@ -1,0 +1,110 @@
+[
+  {
+    "sku": "P0012",
+    "brand": "Beyotime",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11101953/",
+    "title": "A sponge-like nanofiber melatonin-loaded scaffold accelerates vascularized bone regeneration via improving mitochondrial energy metabolism",
+    "year": 2024,
+    "journal": "Materials Today Bio",
+    "locator": "Measurement of alkaline phosphatase (ALP) activity"
+  },
+  {
+    "sku": "S0026",
+    "brand": "Beyotime",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11101953/",
+    "title": "A sponge-like nanofiber melatonin-loaded scaffold accelerates vascularized bone regeneration via improving mitochondrial energy metabolism",
+    "year": 2024,
+    "journal": "Materials Today Bio",
+    "locator": "Measurement of intracellular ATP production"
+  },
+  {
+    "sku": "P0012S",
+    "brand": "Beyotime",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10463860/",
+    "title": "PPARγ activation suppresses chondrocyte ferroptosis through mitophagy in osteoarthritis",
+    "year": 2023,
+    "journal": "Journal of Orthopaedic Surgery and Research",
+    "locator": "Measurement of adenosine triphosphate (ATP) and malondialdehyde (MDA)"
+  },
+  {
+    "sku": "S0027",
+    "brand": "Beyotime",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10463860/",
+    "title": "PPARγ activation suppresses chondrocyte ferroptosis through mitophagy in osteoarthritis",
+    "year": 2023,
+    "journal": "Journal of Orthopaedic Surgery and Research",
+    "locator": "Measurement of adenosine triphosphate (ATP) and malondialdehyde (MDA)"
+  },
+  {
+    "sku": "P0010",
+    "brand": "Beyotime",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9654692/",
+    "title": "Connexin 43 Channels in Osteocytes Are Necessary for Bone Mass and Skeletal Muscle Function in Aged Male Mice",
+    "year": 2022,
+    "journal": "International Journal of Molecular Sciences",
+    "locator": "4.5. Western Blotting Analysis"
+  },
+  {
+    "sku": "60004-1-Ig",
+    "brand": "Proteintech",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232729/",
+    "title": "Zhx2 maintains islet β-cell mass and function by transcriptionally regulating Pax6",
+    "year": 2023,
+    "journal": "iScience",
+    "locator": "Key resources table, GAPDH, RRID AB_2107436"
+  },
+  {
+    "sku": "66009-1-Ig",
+    "brand": "Proteintech",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232729/",
+    "title": "Zhx2 maintains islet β-cell mass and function by transcriptionally regulating Pax6",
+    "year": 2023,
+    "journal": "iScience",
+    "locator": "Key resources table, β-actin, RRID AB_2687938"
+  },
+  {
+    "sku": "23225",
+    "brand": "Thermo Fisher",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8844641/",
+    "title": "Intravenous nicotinamide riboside elevates mouse skeletal muscle NAD+ without impacting respiratory capacity or insulin sensitivity",
+    "year": 2022,
+    "journal": "iScience",
+    "locator": "Key resources table, Pierce BCA protein assay kit"
+  },
+  {
+    "sku": "A22066",
+    "brand": "Thermo Fisher",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8676342/",
+    "title": "Membrane estrogen receptor alpha (ERα) participates in flow-mediated dilation in a ligand-independent manner",
+    "year": 2021,
+    "journal": "eLife",
+    "locator": "Determination of nitrate and nitrite, ATP and H₂O₂ levels in the kidney perfusate (Invitrogen)"
+  },
+  {
+    "sku": "CW2011S",
+    "brand": "CWBIO",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8471402/",
+    "title": "Blood-Derived α-Synuclein Aggregated in the Substantia Nigra of Parabiotic Mice",
+    "year": 2021,
+    "journal": "Biomolecules",
+    "locator": "§2.6 Western Blotting · 明列 CWBIO 与 CW2011S 用于蛋白定量"
+  },
+  {
+    "sku": "23235",
+    "brand": "Thermo Fisher",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11550812/",
+    "title": "Dynamic reorganization of multivesicular bodies and exosome production impacted by sonoporation",
+    "year": 2024,
+    "journal": "Scientific Reports",
+    "locator": "Protein quantification using micro BCA assay · 货号 23235 与厂商同列"
+  },
+  {
+    "sku": "23235",
+    "brand": "Thermo Fisher",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9320900/",
+    "title": "Effect of Pre-Processing Storage Condition of Cell Culture-Conditioned Medium on Extracellular Vesicles Derived from Human Umbilical Cord-Derived Mesenchymal Stromal Cells",
+    "year": 2022,
+    "journal": "International Journal of Molecular Sciences",
+    "locator": "§4.8 Protein Measurement of EV Samples · 厂商与货号同列"
+  }
+]

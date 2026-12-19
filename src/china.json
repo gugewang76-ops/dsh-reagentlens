@@ -1,0 +1,8027 @@
+{
+ "checked": "2026-12-18",
+ "rows": [
+  {
+   "brand": "G-Biosciences",
+   "company": "武汉艾美捷科技有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "厂家中国区列名，供应商也设有品牌专页。报完整货号询含税到货价与货期，未核到逐货号库存。",
+   "url": "https://www.gbiosciences.com/distributors",
+   "contact": "sales@amyjet.com · 027-59626688-8024",
+   "aliases": "AmyJet Scientific 艾美捷 G Biosciences",
+   "shop": "https://amyjet.com/brand/G-Biosciences.shtml"
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "南京福麦斯生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "4008526413",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "广州新晋生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东省、广西、海南省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "020-83602746",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "沈阳海灵兴业商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "024-24865820",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "济南昆腾商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "山东省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "0531-86569073",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "上海明睿生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "上海市",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "021-64049450",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "杭州柏思迈尔生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "0571-87567663",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "合肥睿捷生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "青岛浩赛科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "山东省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "0532-55679910",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "成都东方锐进科技有限公司",
+   "type": "厂家列名",
+   "coverage": "四川省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "028-85135991",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "全国（除陕西、甘肃、青海、宁夏、新疆）",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "400-816-8068",
+   "aliases": "Novus Bio-Techne 优宁维 Univ-bio Shanghai Universal Biotech",
+   "exclude": [
+    "陕西",
+    "甘肃",
+    "青海",
+    "宁夏",
+    "新疆"
+   ],
+   "shop": "https://www.univ-bio.com/"
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "湖南晶科生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南省",
+   "scope": "高校、医院等科研机构，不含企业用户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "0731-84321919",
+   "aliases": "Novus Bio-Techne ",
+   "noEnterprise": true
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "武汉安特捷生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "027-87660672",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "厦门泰京生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "福建省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "重庆金麦生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆市",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "西安易飞生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西省、甘肃省、青海省、宁夏、新疆",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "029-85381776",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "广州聚研生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东省、广西、海南省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "020-87328692",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "北京中源合聚生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京市、河北省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "010-84415678",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "北京百灵克生物科技有限责任公司",
+   "type": "厂家列名",
+   "coverage": "北京市",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "010-58895880",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "北京赛泰克生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京市",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "010-82842640-12",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "天津市莱博科技有限公司",
+   "type": "厂家列名",
+   "coverage": "天津市",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "022-58193915",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "广州真知生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东省、海南省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "020-38385160",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "四川爱德科技有限公司",
+   "type": "厂家列名",
+   "coverage": "四川省",
+   "scope": "仅限名录列明的科研客户。",
+   "url": "https://www.bio-techne.com/cn/distributors/novus",
+   "contact": "400-0505-010",
+   "aliases": "Novus Bio-Techne "
+  },
+  {
+   "brand": "Abnova",
+   "company": "武汉艾美捷科技有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "厂商在 Abnova 中国区名录标注现货中心，单个货号库存待询。 原站可能限制访问。",
+   "url": "https://www.abnova.com/en-global/reserved/distributors/index/cn",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "AmyJet Scientific 艾美捷",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "brand": "Abnova",
+   "company": "泉心泉意（上海）生命科技有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "厂家中国区名录。先核对产品线、收货地和完整订货编码。 原站可能限制访问。",
+   "url": "https://www.abnova.com/en-global/reserved/distributors/index/cn",
+   "contact": "iblpo@ibiologistics.com"
+  },
+  {
+   "brand": "Abnova",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "厂家中国区名录。先核对产品线、收货地和完整订货编码。 原站可能限制访问。",
+   "url": "https://www.abnova.com/en-global/reserved/distributors/index/cn",
+   "contact": "marketing@univ-bio.com · 400-816-8068",
+   "aliases": "优宁维 Univ-bio Shanghai Universal Biotech",
+   "shop": "https://www.univ-bio.com/"
+  },
+  {
+   "brand": "Abnova",
+   "company": "上海群己生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "名录标注专营 Abnova。 原站可能限制访问。",
+   "url": "https://www.abnova.com/en-global/reserved/distributors/index/cn",
+   "contact": "021-59771130"
+  },
+  {
+   "brand": "Abnova",
+   "company": "经科宏达生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "厂家中国区名录。先核对产品线、收货地和完整订货编码。 原站可能限制访问。",
+   "url": "https://www.abnova.com/en-global/reserved/distributors/index/cn",
+   "contact": "sale@jingke.com.cn · 010-62573268"
+  },
+  {
+   "brand": "Jackson ImmunoResearch",
+   "company": "欣博盛生物 / NeoBioscience",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "中国区二抗等常规科研产品，按原厂名录联系确认。",
+   "url": "https://www.jacksonimmuno.com/ordering/distributors/",
+   "aliases": "Jackson JIR 杰克逊  欣博盛 NBS",
+   "shop": "https://www.neobioscience.net/supports/ordering.html",
+   "contact": "021-34613729 · shanghai@neobioscience.com"
+  },
+  {
+   "brand": "Jackson ImmunoResearch",
+   "company": "武汉艾美捷科技有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "中国区二抗等常规科研产品，按原厂名录联系确认。",
+   "url": "https://www.jacksonimmuno.com/ordering/distributors/",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "Jackson JIR 杰克逊  AmyJet Scientific 艾美捷",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "brand": "Jackson ImmunoResearch",
+   "company": "Morey Biosciences Inc.",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "中国区二抗等常规科研产品，按原厂名录联系确认。",
+   "url": "https://www.jacksonimmuno.com/ordering/distributors/",
+   "aliases": "Jackson JIR 杰克逊 ",
+   "contact": "4006-400-850"
+  },
+  {
+   "brand": "Jackson ImmunoResearch",
+   "company": "Seebio Biotech (Shanghai) Co., Ltd.",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "中国区二抗等常规科研产品，按原厂名录联系确认。",
+   "url": "https://www.jacksonimmuno.com/ordering/distributors/",
+   "aliases": "Jackson JIR 杰克逊 西宝",
+   "contact": "021-5027-2978"
+  },
+  {
+   "brand": "Jackson ImmunoResearch",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "中国区二抗等常规科研产品，按原厂名录联系确认。",
+   "url": "https://www.jacksonimmuno.com/ordering/distributors/",
+   "contact": "400-816-8068",
+   "aliases": "Jackson JIR 杰克逊  优宁维 Univ-bio Shanghai Universal Biotech",
+   "shop": "https://www.univ-bio.com/"
+  },
+  {
+   "brand": "Biotium",
+   "company": "武汉艾美捷科技有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "见亚太代理商名录 China 栏。",
+   "url": "https://biotium.com/authorized-distributors/asia/",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "AmyJet Scientific 艾美捷",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "brand": "Biotium",
+   "company": "Baotian Biotechnology (Shanghai) Co., Ltd.",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "见亚太代理商名录 China 栏。",
+   "url": "https://biotium.com/authorized-distributors/asia/",
+   "contact": "021-50796036"
+  },
+  {
+   "brand": "Biotium",
+   "company": "Beijing Bosunlife Biotechnology Co., Ltd.",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "见亚太代理商名录 China 栏。",
+   "url": "https://biotium.com/authorized-distributors/asia/",
+   "contact": "400-040-2070"
+  },
+  {
+   "brand": "Biotium",
+   "company": "OPE (Shanghai) Technology Development Co., Ltd.",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "见亚太代理商名录 China 栏。",
+   "url": "https://biotium.com/authorized-distributors/asia/",
+   "contact": "400-630-2280"
+  },
+  {
+   "brand": "SouthernBiotech",
+   "company": "武汉艾美捷科技有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "厂家中国区名录。先核对产品线、收货地和完整订货编码。",
+   "url": "https://www.southernbiotech.com/international-distributors/",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "Southern Biotech  AmyJet Scientific 艾美捷",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "brand": "SouthernBiotech",
+   "company": "Beijing Seaskybio Technology Co Ltd",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "厂家中国区名录。先核对产品线、收货地和完整订货编码。",
+   "url": "https://www.southernbiotech.com/international-distributors/",
+   "aliases": "Southern Biotech "
+  },
+  {
+   "brand": "SouthernBiotech",
+   "company": "Beijing Biolead International Trading Co., Ltd.",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "厂家中国区名录。先核对产品线、收货地和完整订货编码。",
+   "url": "https://www.southernbiotech.com/international-distributors/",
+   "aliases": "Southern Biotech ",
+   "contact": "400-650-8846"
+  },
+  {
+   "brand": "SouthernBiotech",
+   "company": "BioPike, LLC",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "厂家中国区名录。先核对产品线、收货地和完整订货编码。",
+   "url": "https://www.southernbiotech.com/international-distributors/",
+   "aliases": "Southern Biotech ",
+   "contact": "400-8088-345"
+  },
+  {
+   "brand": "SouthernBiotech",
+   "company": "欣博盛生物 / NeoBioscience",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "厂家中国区名录。先核对产品线、收货地和完整订货编码。",
+   "url": "https://www.southernbiotech.com/international-distributors/",
+   "aliases": "Southern Biotech  欣博盛 NBS",
+   "shop": "https://www.neobioscience.net/supports/ordering.html",
+   "contact": "400-6800-892"
+  },
+  {
+   "brand": "SouthernBiotech",
+   "company": "Dakewe",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "原厂中国区名录写作 Dakewe，具体签约主体、授权地区及货号需复核。",
+   "url": "https://www.southernbiotech.com/international-distributors/",
+   "aliases": "Southern Biotech 达科为 Dakewe 深圳市达科为生物技术股份有限公司",
+   "shop": "https://www.dakewe.com/about/introduction/index.html"
+  },
+  {
+   "brand": "Cayman Chemical",
+   "company": "武汉艾美捷科技有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "中国区采购指南，普通分析试剂按具体货号核实品类。",
+   "url": "https://www.caymanchem.com/globalbuyersguide/CN",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "Cayman 开曼 AmyJet Scientific 艾美捷",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "brand": "Cayman Chemical",
+   "company": "BioPike, LLC",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "中国区采购指南，普通分析试剂按具体货号核实品类。",
+   "url": "https://www.caymanchem.com/globalbuyersguide/CN",
+   "aliases": "Cayman 开曼",
+   "contact": "400-8088-345 · order@biopike.com.cn"
+  },
+  {
+   "brand": "Cayman Chemical",
+   "company": "欣博盛生物 / NeoBioscience",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "中国区采购指南，普通分析试剂按具体货号核实品类。",
+   "url": "https://www.caymanchem.com/globalbuyersguide/CN",
+   "aliases": "Cayman 开曼 欣博盛 NBS",
+   "shop": "https://www.neobioscience.net/supports/ordering.html",
+   "contact": "0755-26755892 · info@neobioscience.com"
+  },
+  {
+   "brand": "Cayman Chemical",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "中国区采购指南，普通分析试剂按具体货号核实品类。",
+   "url": "https://www.caymanchem.com/globalbuyersguide/CN",
+   "contact": "400-816-8068",
+   "aliases": "Cayman 开曼 优宁维 Univ-bio Shanghai Universal Biotech",
+   "shop": "https://www.univ-bio.com/"
+  },
+  {
+   "brand": "Vector Laboratories",
+   "company": "欣博盛生物 / NeoBioscience",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "国际经销商名录 China 栏。",
+   "url": "https://vectorlabs.com/international-distributors/",
+   "aliases": "Vector Labs 欣博盛 NBS",
+   "shop": "https://www.neobioscience.net/supports/ordering.html",
+   "contact": "400-6800-892"
+  },
+  {
+   "brand": "APExBIO",
+   "company": "Shanghai WeiHuan Biotech Co., Ltd.",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "厂商全球经销商名录的中国区条目。",
+   "url": "https://www.apexbt.com/worldwide-distributors",
+   "contact": "400-656-3080",
+   "aliases": "Apex bio"
+  },
+  {
+   "brand": "GenScript",
+   "company": "上海申澳生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "上海"
+  },
+  {
+   "brand": "GenScript",
+   "company": "杭州奥谦生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "浙江"
+  },
+  {
+   "brand": "GenScript",
+   "company": "南京通震宇生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "南京及安徽",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "江苏、安徽",
+   "cities": [
+    "南京"
+   ],
+   "onlyProvince": "江苏"
+  },
+  {
+   "brand": "GenScript",
+   "company": "北京诺为生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "北京",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "北京"
+  },
+  {
+   "brand": "GenScript",
+   "company": "甘肃天宇仪器设备有限公司",
+   "type": "厂家列名",
+   "coverage": "兰州",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "甘肃",
+   "cities": [
+    "兰州"
+   ]
+  },
+  {
+   "brand": "GenScript",
+   "company": "天津百倍生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "天津",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "天津"
+  },
+  {
+   "brand": "GenScript",
+   "company": "青岛宝迈得生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "山东",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "山东"
+  },
+  {
+   "brand": "GenScript",
+   "company": "河南同创实业有限公司",
+   "type": "厂家列名",
+   "coverage": "河南",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "河南"
+  },
+  {
+   "brand": "GenScript",
+   "company": "四川小强科仪科技有限公司",
+   "type": "厂家列名",
+   "coverage": "四川",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "四川"
+  },
+  {
+   "brand": "GenScript",
+   "company": "云南表达科技有限公司",
+   "type": "厂家列名",
+   "coverage": "云南",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "云南"
+  },
+  {
+   "brand": "GenScript",
+   "company": "重庆华凯飞创生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "重庆"
+  },
+  {
+   "brand": "GenScript",
+   "company": "哈尔滨经纬百科生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "黑龙江",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "黑龙江"
+  },
+  {
+   "brand": "GenScript",
+   "company": "沈阳汇锋生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "辽宁"
+  },
+  {
+   "brand": "GenScript",
+   "company": "漠宝（厦门）生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "厦门",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "福建",
+   "cities": [
+    "厦门"
+   ]
+  },
+  {
+   "brand": "GenScript",
+   "company": "广州普洋仪器仪表有限公司",
+   "type": "厂家列名",
+   "coverage": "广州",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "广东",
+   "cities": [
+    "广州"
+   ]
+  },
+  {
+   "brand": "GenScript",
+   "company": "广州聚研生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广州",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "广东",
+   "cities": [
+    "广州"
+   ]
+  },
+  {
+   "brand": "GenScript",
+   "company": "广州市左克生物科技发展有限公司",
+   "type": "厂家列名",
+   "coverage": "广州",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "广东",
+   "cities": [
+    "广州"
+   ]
+  },
+  {
+   "brand": "GenScript",
+   "company": "深圳市凯联生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "深圳",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "广东",
+   "cities": [
+    "深圳"
+   ]
+  },
+  {
+   "brand": "GenScript",
+   "company": "海南科仪实业有限公司",
+   "type": "厂家列名",
+   "coverage": "海南",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "海南"
+  },
+  {
+   "brand": "GenScript",
+   "company": "湖南竞择生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "湖南"
+  },
+  {
+   "brand": "GenScript",
+   "company": "武汉柏迈行科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北",
+   "scope": "仅目录产品，官网可查区域联系人。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "aliases": "金斯瑞",
+   "region": "湖北"
+  },
+  {
+   "brand": "Applygen",
+   "company": "北京中科锐进科技有限责任公司",
+   "type": "厂家列名",
+   "coverage": "北京（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "北京",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "上海腾翌生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "上海",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "杭州达文生物有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "浙江",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "西安润德生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "陕西",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "重庆亦星亦源生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "重庆",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "重庆市宝欣泰生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "重庆",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "重庆博尔科生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "重庆",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "天津为科生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "天津（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "天津",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "石家庄丰悦生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河北（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "河北",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "河北瑞帕特生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河北（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "河北",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "沈阳科硕商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "辽宁",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "长春宝信生物科技有限责任公司",
+   "type": "厂家列名",
+   "coverage": "吉林（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "吉林",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "黑龙江积发生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "黑龙江（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "黑龙江",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "南关区瑞驰生物试剂经销处",
+   "type": "厂家列名",
+   "coverage": "黑龙江（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "黑龙江",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "博蕴生物科技（温州）有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "浙江",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "南京阿尔法生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "江苏",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "扬州必帮生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "江苏",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "无锡金瑞生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "江苏",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "厦门森柯思科技有限公司",
+   "type": "厂家列名",
+   "coverage": "福建（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "福建",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "厦门百赛生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "福建（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "福建",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "济南研科生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "山东（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "山东",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "青岛微积分科学仪器有限公司",
+   "type": "厂家列名",
+   "coverage": "山东（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "山东",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "济南凯博生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "山东（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "山东",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "郑州润研商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "河南（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "河南",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "郑州普赛商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "河南（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "河南",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "武汉科瑞生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "湖北",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "南昌赛尔科学仪器有限公司",
+   "type": "厂家列名",
+   "coverage": "江西（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "江西",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "长沙贝如康生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "湖南",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "广州威佳科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "广东",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "广州瑞舒生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "广东",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "广州艾莎生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "广东",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "广州慧恒生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "广东",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "合肥大械生物科技集团有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "安徽",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "上海起发实验试剂有限公司",
+   "type": "厂家列名",
+   "coverage": "上海（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "上海",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "沈阳一科生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "辽宁",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "深圳市瑞鑫生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "广东",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "深圳市博赛信科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "广东",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "长沙市诚睿生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "湖南",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "昆明克里克生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "云南（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "云南",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "山西来宝同创科技有限公司",
+   "type": "厂家列名",
+   "coverage": "山西（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "山西",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "河北艾锦科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河北（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "河北",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "贵阳沃尔森生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "贵州（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "贵州",
+   "local": true
+  },
+  {
+   "brand": "Applygen",
+   "company": "甘肃瑞维斯生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "甘肃（名录所在地）",
+   "scope": "厂家列名。收货区域与供货权限需按货号确认。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱",
+   "region": "甘肃",
+   "local": true
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国 · 货号直购",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "按完整货号在中国站核对中国区包装、价格和账号权限。其他市场的链接不能直接当作国内报价。",
+   "url": "https://www.thermofisher.cn/store/v2/quick-order",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "other": "https://www.thermofisher.cn/cn/zh/home/china/Anti-counterfeit-and-Gray-Market.html"
+  },
+  {
+   "brand": "Sigma-Aldrich",
+   "company": "默克生命科学中国站",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "中国站查货号与包装后下单或询价。应确认具体订货后缀，美元价不换算为国内报价。",
+   "url": "https://www.sigmaaldrich.cn/CN/zh",
+   "contact": "400-620-3333 · ordercn@merckgroup.com",
+   "aliases": "Sigma 西格玛 默克 Merck Supelco Millipore MilliporeSigma SAFC"
+  },
+  {
+   "brand": "Sigma-Aldrich",
+   "company": "默克生命科学购 · 微信小程序",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "官方移动入口，仅部分西格玛产品支持微信下单。",
+   "url": "https://www.sigmaaldrich.cn/CN/zh/campaigns/promotion/wechat-mini-program",
+   "aliases": "Sigma 西格玛 默克 Merck"
+  },
+  {
+   "brand": "Promega",
+   "company": "普洛麦格（北京）生物技术有限公司",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "按生命科学产品、交付地区查询。四川等地显示品牌销售窗口，先联系中国分公司。中国大陆未开通官网在线销售。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "contact": "010-58256268 · info@promega.com.cn",
+   "aliases": "普洛麦格 普洛梅格",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "赛信通（上海）生物试剂有限公司",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "按收货地查授权经销商，亦可咨询中国销售部。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "contact": "400-647-3287",
+   "aliases": "CST 赛信通"
+  },
+  {
+   "brand": "Abcam",
+   "company": "Abcam 中国订购咨询",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "按省市查询经销商或邮件询价。旧版名单不能证明当前授权。",
+   "url": "https://www.abcam.cn/contact-us",
+   "contact": "cn.orders@abcam.com",
+   "aliases": "艾博抗 爱博抗"
+  },
+  {
+   "brand": "Huabio",
+   "company": "华安生物 · 办事处及代理商",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "在品牌页面选择省份，再核实具体抗体及应用。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物"
+  },
+  {
+   "brand": "ABclonal",
+   "company": "ABclonal 中国 · 授权代理商查询",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "选择省和市区，再按服务机构、部门与产品线核对。城市旧称或本地未列的地区，请向品牌订购邮箱咨询。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "contact": "400-999-6126 · sale-internaltrade@abclonal.com",
+   "aliases": "爱博泰克",
+   "localities": {
+    "北京": [
+     "东城区",
+     "西城区",
+     "朝阳区",
+     "丰台区",
+     "石景山区",
+     "海淀区",
+     "门头沟区",
+     "房山区",
+     "通州区",
+     "顺义区",
+     "昌平区",
+     "大兴区",
+     "平谷区",
+     "怀柔区"
+    ],
+    "上海": [
+     "黄浦区",
+     "徐汇区",
+     "长宁区",
+     "静安区",
+     "普陀区",
+     "虹口区",
+     "杨浦区",
+     "闵行区",
+     "宝山区",
+     "嘉定区",
+     "浦东新区",
+     "金山区",
+     "松江区",
+     "奉贤区",
+     "青浦区"
+    ],
+    "天津": [
+     "和平区",
+     "河东区",
+     "河西区",
+     "南开区",
+     "河北区",
+     "滨海新区",
+     "东丽区",
+     "西青区",
+     "津南区",
+     "北辰区",
+     "宁河区",
+     "武清区",
+     "宝坻区"
+    ],
+    "重庆": [
+     "万州区",
+     "涪陵区",
+     "渝中区",
+     "大渡口区",
+     "江北区",
+     "沙坪坝区",
+     "九龙坡区",
+     "南岸区",
+     "北碚区",
+     "渝北区",
+     "巴南区",
+     "长寿区",
+     "城口县",
+     "丰都县",
+     "垫江县",
+     "忠县",
+     "云阳县",
+     "奉节县",
+     "巫山县",
+     "巫溪县",
+     "黔江区",
+     "石柱土家族自治县",
+     "秀山土家族苗族自治县",
+     "酉阳土家族苗族自治县",
+     "彭水苗族土家族自治县",
+     "江津区",
+     "合川区",
+     "永川区",
+     "南川区"
+    ],
+    "河北": [
+     "石家庄",
+     "唐山",
+     "秦皇岛",
+     "邯郸",
+     "邢台",
+     "保定",
+     "张家口",
+     "承德",
+     "沧州",
+     "廊坊",
+     "衡水"
+    ],
+    "山西": [
+     "太原",
+     "大同",
+     "阳泉",
+     "长治",
+     "晋城",
+     "朔州",
+     "晋中",
+     "运城",
+     "忻州",
+     "临汾",
+     "吕梁"
+    ],
+    "内蒙古": [
+     "呼和浩特",
+     "包头",
+     "乌海",
+     "赤峰",
+     "通辽",
+     "鄂尔多斯",
+     "呼伦贝尔",
+     "巴彦淖尔",
+     "乌兰察布",
+     "兴安",
+     "锡林郭勒",
+     "阿拉善"
+    ],
+    "辽宁": [
+     "沈阳",
+     "大连",
+     "鞍山",
+     "抚顺",
+     "本溪",
+     "丹东",
+     "锦州",
+     "营口",
+     "阜新",
+     "辽阳",
+     "盘锦",
+     "铁岭",
+     "朝阳",
+     "葫芦岛"
+    ],
+    "吉林": [
+     "长春",
+     "吉林",
+     "四平",
+     "辽源",
+     "通化",
+     "白山",
+     "松原",
+     "白城",
+     "延边"
+    ],
+    "黑龙江": [
+     "哈尔滨",
+     "齐齐哈尔",
+     "鸡西",
+     "鹤岗",
+     "双鸭山",
+     "大庆",
+     "伊春",
+     "佳木斯",
+     "七台河",
+     "牡丹江",
+     "黑河",
+     "绥化",
+     "大兴安岭"
+    ],
+    "江苏": [
+     "南京",
+     "无锡",
+     "徐州",
+     "常州",
+     "苏州",
+     "南通",
+     "连云港",
+     "淮安",
+     "盐城",
+     "扬州",
+     "镇江",
+     "泰州",
+     "宿迁"
+    ],
+    "浙江": [
+     "杭州",
+     "宁波",
+     "温州",
+     "嘉兴",
+     "湖州",
+     "绍兴",
+     "金华",
+     "衢州",
+     "舟山",
+     "台州",
+     "丽水"
+    ],
+    "安徽": [
+     "合肥",
+     "芜湖",
+     "蚌埠",
+     "淮南",
+     "马鞍山",
+     "淮北",
+     "铜陵",
+     "安庆",
+     "黄山",
+     "滁州",
+     "阜阳",
+     "宿州",
+     "六安",
+     "亳州",
+     "池州",
+     "宣城"
+    ],
+    "福建": [
+     "福州",
+     "厦门",
+     "莆田",
+     "三明",
+     "泉州",
+     "漳州",
+     "南平",
+     "龙岩",
+     "宁德"
+    ],
+    "江西": [
+     "南昌",
+     "景德镇",
+     "萍乡",
+     "九江",
+     "新余",
+     "鹰潭",
+     "赣州",
+     "吉安",
+     "宜春",
+     "抚州",
+     "上饶"
+    ],
+    "山东": [
+     "济南",
+     "青岛",
+     "淄博",
+     "枣庄",
+     "东营",
+     "烟台",
+     "潍坊",
+     "济宁",
+     "泰安",
+     "威海",
+     "日照",
+     "临沂",
+     "德州",
+     "聊城",
+     "滨州",
+     "菏泽"
+    ],
+    "河南": [
+     "郑州",
+     "开封",
+     "洛阳",
+     "平顶山",
+     "安阳",
+     "鹤壁",
+     "新乡",
+     "焦作",
+     "濮阳",
+     "许昌",
+     "漯河",
+     "三门峡",
+     "南阳",
+     "商丘",
+     "信阳",
+     "周口",
+     "驻马店",
+     "济源"
+    ],
+    "湖北": [
+     "武汉",
+     "黄石",
+     "十堰",
+     "宜昌",
+     "鄂州",
+     "荆门",
+     "孝感",
+     "荆州",
+     "黄冈",
+     "咸宁",
+     "随州",
+     "恩施",
+     "仙桃",
+     "潜江",
+     "天门",
+     "神农架"
+    ],
+    "湖南": [
+     "长沙",
+     "株洲",
+     "湘潭",
+     "衡阳",
+     "邵阳",
+     "岳阳",
+     "常德",
+     "张家界",
+     "益阳",
+     "郴州",
+     "永州",
+     "怀化",
+     "娄底",
+     "湘西"
+    ],
+    "广东": [
+     "广州",
+     "韶关",
+     "深圳",
+     "珠海",
+     "汕头",
+     "佛山",
+     "江门",
+     "湛江",
+     "茂名",
+     "肇庆",
+     "惠州",
+     "梅州",
+     "汕尾",
+     "河源",
+     "阳江",
+     "清远",
+     "东莞",
+     "中山",
+     "潮州",
+     "揭阳",
+     "云浮"
+    ],
+    "广西": [
+     "南宁",
+     "柳州",
+     "桂林",
+     "梧州",
+     "北海",
+     "防城港",
+     "钦州",
+     "贵港",
+     "玉林",
+     "百色",
+     "贺州",
+     "河池",
+     "来宾",
+     "崇左"
+    ],
+    "海南": [
+     "海口",
+     "三亚",
+     "五指山",
+     "琼海",
+     "儋州",
+     "文昌",
+     "万宁",
+     "东方"
+    ],
+    "四川": [
+     "成都",
+     "自贡",
+     "攀枝花",
+     "泸州",
+     "德阳",
+     "绵阳",
+     "广元",
+     "遂宁",
+     "内江",
+     "乐山",
+     "南充",
+     "眉山",
+     "宜宾",
+     "广安",
+     "雅安",
+     "巴中",
+     "资阳",
+     "阿坝",
+     "甘孜",
+     "凉山"
+    ],
+    "贵州": [
+     "贵阳",
+     "六盘水",
+     "遵义",
+     "安顺",
+     "铜仁",
+     "黔西南",
+     "毕节",
+     "黔东南",
+     "黔南"
+    ],
+    "云南": [
+     "昆明",
+     "曲靖",
+     "玉溪",
+     "保山",
+     "昭通",
+     "丽江",
+     "普洱",
+     "临沧",
+     "楚雄",
+     "红河",
+     "文山",
+     "西双版纳",
+     "大理",
+     "德宏",
+     "迪庆"
+    ],
+    "西藏": [
+     "拉萨",
+     "昌都",
+     "山南",
+     "日喀则",
+     "那曲",
+     "阿里",
+     "林芝"
+    ],
+    "陕西": [
+     "西安",
+     "铜川",
+     "宝鸡",
+     "咸阳",
+     "渭南",
+     "延安",
+     "汉中",
+     "榆林",
+     "安康",
+     "商洛"
+    ],
+    "甘肃": [
+     "兰州",
+     "嘉峪关",
+     "金昌",
+     "白银",
+     "天水",
+     "武威",
+     "张掖",
+     "平凉",
+     "酒泉",
+     "庆阳",
+     "定西",
+     "陇南",
+     "临夏",
+     "甘南"
+    ],
+    "青海": [
+     "西宁",
+     "海东",
+     "海北",
+     "黄南",
+     "海南",
+     "果洛",
+     "玉树"
+    ],
+    "宁夏": [
+     "银川",
+     "石嘴山",
+     "吴忠",
+     "固原",
+     "中卫"
+    ],
+    "新疆": [
+     "乌鲁木齐",
+     "克拉玛依",
+     "吐鲁番",
+     "哈密",
+     "昌吉",
+     "博尔塔拉",
+     "巴音郭楞",
+     "阿克苏",
+     "克孜勒苏",
+     "喀什",
+     "和田",
+     "伊犁",
+     "塔城",
+     "阿勒泰",
+     "石河子",
+     "阿拉尔",
+     "图木舒克",
+     "五家渠"
+    ]
+   }
+  },
+  {
+   "brand": "GenScript",
+   "company": "金斯瑞 · 目录产品查询",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "未列经销商的地区，通过品牌订购入口咨询。",
+   "url": "https://www.genscript.com.cn/distributor.html",
+   "contact": "product@genscript.com.cn",
+   "aliases": "金斯瑞",
+   "shop": "https://www.genscript.com.cn/contact.html"
+  },
+  {
+   "brand": "Applygen",
+   "company": "普利莱 · 全国授权经销商查询",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "可按地区或经销商全名查找。",
+   "url": "https://www.applygen.com/index.php?a=index&c=Lists&m=home&tid=34",
+   "aliases": "普利莱"
+  },
+  {
+   "brand": "R&D Systems",
+   "company": "Bio-Techne 中国授权代理商网络",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "选择品牌和中国地区核实授权范围，各品牌经销商分别查询。",
+   "url": "https://www.rndsystems.com/cn/distributors",
+   "contact": "021-52380373",
+   "aliases": "Bio-Techne R&D RD Systems"
+  },
+  {
+   "brand": "Novus Biologicals",
+   "company": "Bio-Techne 中国授权代理商网络",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "选择品牌和中国地区核实授权范围，各品牌经销商分别查询。",
+   "url": "https://www.rndsystems.com/cn/distributors",
+   "aliases": "Bio-Techne "
+  },
+  {
+   "brand": "Tocris",
+   "company": "Bio-Techne 中国授权代理商网络",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "选择品牌和中国地区核实授权范围，各品牌经销商分别查询。",
+   "url": "https://www.rndsystems.com/cn/distributors",
+   "aliases": "Bio-Techne "
+  },
+  {
+   "brand": "ProteinSimple",
+   "company": "Bio-Techne 中国授权代理商网络",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "选择品牌和中国地区核实授权范围，各品牌经销商分别查询。",
+   "url": "https://www.rndsystems.com/cn/distributors",
+   "aliases": "Bio-Techne "
+  },
+  {
+   "brand": "Proteintech",
+   "company": "武汉三鹰生物技术有限公司",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "按货号或靶点咨询中国团队，确认克隆号、规格及库存。",
+   "url": "https://www.ptglab.com/contact",
+   "contact": "027-87531629 · Proteintech-CN@ptglab.com",
+   "aliases": "三鹰 Proteintech PTG",
+   "shop": "https://www.ptgcn.com/"
+  },
+  {
+   "brand": "Selleck",
+   "company": "Selleck 中国 · 产品订购",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "按化合物、规格和货号查询，中国区价格以本地页面或回复为准。",
+   "url": "https://www.selleck.cn/orderinfo.html",
+   "contact": "400-668-6834 · info@selleck.cn",
+   "aliases": "Selleck Chemicals 塞拉克"
+  },
+  {
+   "brand": "QIAGEN",
+   "company": "QIAGEN China (Shanghai) Co., Ltd.",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "中国订购联系页提供订单电话，按货号咨询。",
+   "url": "https://www.qiagen.com/us/contact-us/global-contacts/subsidiaries/ordering-china",
+   "contact": "021-3865-3865 · China@qiagen.com",
+   "aliases": "凯杰"
+  },
+  {
+   "brand": "Dojindo",
+   "company": "东仁化学科技（上海）有限公司",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "查看同仁化学中国产品目录及订单流程。",
+   "url": "https://dojindo.cn/",
+   "aliases": "东仁 北仁 同仁化学"
+  },
+  {
+   "brand": "Dojindo",
+   "company": "北仁化学科技（北京）有限公司",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "中国站列名的北京业务窗口，具体服务地区另询。",
+   "url": "https://dojindo.cn/",
+   "aliases": "同仁化学"
+  },
+  {
+   "brand": "MedChemExpress",
+   "company": "MCE 中国 · 销售咨询",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "中国站产品手册列明销售热线。以具体货号、盐型及包装询价。",
+   "url": "https://www.medchemexpress.cn/Inhibitor/MCE_Inhibitor_Cocktails_cn.pdf",
+   "contact": "400-820-3792 · sales@MedChemExpress.cn",
+   "aliases": "MCE"
+  },
+  {
+   "brand": "Corning",
+   "company": "康宁生命科学 · 中国客户服务",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "核对培养板、读数耗材和包装编码，无账号时按官方指引找授权经销商。 本次访问较慢，可先通过客服核实。",
+   "url": "https://www.corning.com/cn/zh/products/life-sciences/support-main.html",
+   "contact": "400-600-0207",
+   "aliases": "康宁 Costar Falcon",
+   "shop": "https://www.corning.com/cn/zh/products/life-sciences/config/Distributors.html"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "在商品分类页按货号选包装，核对订购与发票。",
+   "url": "https://www.beyotime.com/",
+   "aliases": "碧云天 碧云天生物技术"
+  },
+  {
+   "brand": "CWBIO",
+   "company": "康为世纪 · 在线订购",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "通过官网货号或商品页选规格。",
+   "url": "https://www.cwbio.com/product/detail/id/10290",
+   "aliases": "康为世纪",
+   "contact": "400-0688-426"
+  },
+  {
+   "brand": "综合渠道",
+   "company": "丁香通 · 品牌和供应商检索",
+   "type": "询价平台",
+   "coverage": "中国大陆",
+   "scope": "用英文品牌及货号找卖家并比价。信息发布页面不能证明授权、现货或成交价。 站点可能限流。",
+   "url": "https://www.biomart.cn/",
+   "aliases": "BioMart 丁香园 丁香通",
+   "general": true
+  },
+  {
+   "brand": "综合渠道",
+   "company": "优宁维商城",
+   "type": "询价平台",
+   "coverage": "中国大陆",
+   "scope": "科研抗体、检测试剂等可查品牌与货号，需核对区域、SKU、供货主体。",
+   "url": "https://www.univ-bio.com/brandList.html",
+   "contact": "400-816-8068",
+   "aliases": "Univ-bio 上海优宁维生物科技股份有限公司",
+   "general": true,
+   "shop": "https://www.univ-bio.com/"
+  },
+  {
+   "brand": "综合渠道",
+   "company": "国药试剂网上商城",
+   "type": "询价平台",
+   "coverage": "中国大陆",
+   "scope": "从国药集团化学试剂有限公司官网进入网上商城，核对品牌和供货资质。",
+   "url": "https://www.sinoreagent.com/",
+   "aliases": "国药集团化学试剂有限公司 沪试 国药试剂 Sinoreagent",
+   "general": true,
+   "shop": "https://www.reagent.com.cn/"
+  },
+  {
+   "brand": "综合渠道",
+   "company": "艾美捷 · 代理品牌检索",
+   "type": "询价平台",
+   "coverage": "中国大陆",
+   "scope": "从品牌目录进入产品检索或发货号询价，逐品牌核验代理资格。",
+   "url": "https://www.amyjet.com/brand/",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "AmyJet 武汉艾美捷科技有限公司",
+   "general": true
+  },
+  {
+   "brand": "综合渠道",
+   "company": "泉心泉意 · Lab Direct",
+   "type": "机构采购",
+   "coverage": "中国大陆",
+   "scope": "机构供应链与集采入口，确认本单位是否开通、供应商准入和审批流程。",
+   "url": "https://www.qxqygroup.com/",
+   "aliases": "泉心泉意 QXQY",
+   "general": true,
+   "shop": "https://www.lab-direct.com/"
+  },
+  {
+   "brand": "综合渠道",
+   "company": "锐竞科研采购平台",
+   "type": "机构采购",
+   "coverage": "中国大陆",
+   "scope": "使用所在机构已开通的采购入口，核对入驻供应商、合同价与所需资质。",
+   "url": "https://srpp.rjmart.cn/",
+   "aliases": "锐竞 RJmart",
+   "general": true
+  },
+  {
+   "brand": "综合渠道",
+   "company": "来买云 · 试剂耗材采购",
+   "type": "机构采购",
+   "coverage": "中国大陆",
+   "scope": "仅作机构应用案例。平台需单位开通，按本单位入口和供应商准入规则操作。",
+   "url": "https://chem.lzu.edu.cn/ueditor/php/upload/file/20251104/1762218975890254.pdf",
+   "aliases": "来买科研采购 Labmai",
+   "general": true,
+   "example": true
+  },
+  {
+   "brand": "Proteintech",
+   "company": "三鹰 · 区域授权经销商查询",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "按地区查询，先确认产品线与包装。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG"
+  },
+  {
+   "brand": "TargetMol",
+   "company": "TargetMol 中国销售",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "官方产品页选规格、查询库存和交期。",
+   "url": "https://www.targetmol.cn/",
+   "contact": "sales@targetmol.cn · 400-820-0310",
+   "aliases": "陶术 陶术生物"
+  },
+  {
+   "brand": "Eppendorf",
+   "company": "艾本德 eShop",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "可按货号快速或批量订购，核对包装件数和账户权限。",
+   "url": "https://www.eppendorf.com/cn-zh/service-support/ordering/eshop/",
+   "aliases": "艾本德"
+  },
+  {
+   "brand": "NeoBioscience",
+   "company": "长沙夏威生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南（名录所在地）",
+   "scope": "按原厂名录核对区域与品牌自有产品，不代表其他代销品牌。",
+   "url": "https://www.neobioscience.net/about-us/distributors.html",
+   "aliases": "欣博盛",
+   "region": "湖南",
+   "local": true
+  },
+  {
+   "brand": "NeoBioscience",
+   "company": "江西宝灵科技发展有限公司",
+   "type": "厂家列名",
+   "coverage": "江西（名录所在地）",
+   "scope": "按原厂名录核对区域与品牌自有产品，不代表其他代销品牌。",
+   "url": "https://www.neobioscience.net/about-us/distributors.html",
+   "aliases": "欣博盛",
+   "region": "江西",
+   "local": true
+  },
+  {
+   "brand": "NeoBioscience",
+   "company": "南京普诺恩生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏（名录所在地）",
+   "scope": "按原厂名录核对区域与品牌自有产品，不代表其他代销品牌。",
+   "url": "https://www.neobioscience.net/about-us/distributors.html",
+   "aliases": "欣博盛",
+   "region": "江苏",
+   "local": true
+  },
+  {
+   "brand": "NeoBioscience",
+   "company": "厦门浩禾生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "福建（名录所在地）",
+   "scope": "按原厂名录核对区域与品牌自有产品，不代表其他代销品牌。",
+   "url": "https://www.neobioscience.net/about-us/distributors.html",
+   "aliases": "欣博盛",
+   "region": "福建",
+   "local": true
+  },
+  {
+   "brand": "NeoBioscience",
+   "company": "武汉安特捷生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北（名录所在地）",
+   "scope": "按原厂名录核对区域与品牌自有产品，不代表其他代销品牌。",
+   "url": "https://www.neobioscience.net/about-us/distributors.html",
+   "aliases": "欣博盛",
+   "region": "湖北",
+   "local": true
+  },
+  {
+   "brand": "NeoBioscience",
+   "company": "欣博盛生物 · 订购咨询",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "订购指南和采购咨询，代理品牌另核。",
+   "url": "https://www.neobioscience.net/supports/ordering.html",
+   "contact": "400-6800-892",
+   "aliases": "欣博盛 NBS"
+  },
+  {
+   "brand": "BD Biosciences",
+   "company": "BD 生物科学 · 中国客服",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "联系中国区客服，按具体货号查询订购方式。",
+   "url": "https://www.bdbiosciences.com/zh-cn/support/contact-us",
+   "contact": "400-819-9900",
+   "aliases": "碧迪 BD Pharmingen"
+  },
+  {
+   "brand": "综合渠道",
+   "company": "Fisher Scientific 中国",
+   "type": "询价平台",
+   "coverage": "中国大陆",
+   "scope": "可检索蛋白分析试剂和耗材，提供售前咨询与在线订单支持，需确认具体品牌和供货主体。",
+   "url": "https://www.fishersci.cn/cn/zh/home.html",
+   "aliases": "Fisher Scientific 费舍尔 飞世尔",
+   "general": true
+  },
+  {
+   "brand": "Roche",
+   "company": "默克生命科学中国站",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "已定位该货号的中国区页面。可售包装、价格、税费和库存以供应方答复为准。",
+   "url": "https://www.sigmaaldrich.cn/CN/zh/product/roche/coro",
+   "contact": "400-620-3333 · ordercn@merckgroup.com",
+   "aliases": "罗氏",
+   "sku": "CO-RO"
+  },
+  {
+   "brand": "USP",
+   "company": "默克生命科学中国站",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "已定位该货号的中国区页面。可售包装、价格、税费和库存以供应方答复为准。",
+   "url": "https://www.sigmaaldrich.cn/CN/en/product/usp/1044006",
+   "contact": "400-620-3333 · ordercn@merckgroup.com",
+   "aliases": "美国药典",
+   "sku": "1044006"
+  },
+  {
+   "brand": "Sigma-Aldrich",
+   "company": "默克生命科学中国站",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "已定位该货号的中国区页面。可售包装、价格、税费和库存以供应方答复为准。",
+   "url": "https://www.sigmaaldrich.cn/CN/zh/product/sial/c0750",
+   "contact": "400-620-3333 · ordercn@merckgroup.com",
+   "sku": "C0750"
+  },
+  {
+   "brand": "Sigma-Aldrich",
+   "company": "默克生命科学中国站",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "已定位该货号的中国区页面。可售包装、价格、税费和库存以供应方答复为准。",
+   "url": "https://www.sigmaaldrich.cn/CN/zh/product/sigma/p8340",
+   "contact": "400-620-3333 · ordercn@merckgroup.com",
+   "sku": "P8340"
+  },
+  {
+   "brand": "Supelco",
+   "company": "默克生命科学中国站",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "已定位该货号的中国区页面。可售包装、价格、税费和库存以供应方答复为准。",
+   "url": "https://www.sigmaaldrich.cn/CN/en/product/sial/phr1004",
+   "contact": "400-620-3333 · ordercn@merckgroup.com",
+   "aliases": "默克 Sigma-Aldrich",
+   "sku": "PHR1004"
+  },
+  {
+   "brand": "Supelco",
+   "company": "默克生命科学中国站",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "已定位该货号的中国区页面。可售包装、价格、税费和库存以供应方答复为准。",
+   "url": "https://www.sigmaaldrich.cn/CN/zh/product/sial/phr1005",
+   "contact": "400-620-3333 · ordercn@merckgroup.com",
+   "aliases": "默克 Sigma-Aldrich",
+   "sku": "PHR1005"
+  },
+  {
+   "brand": "Selleck",
+   "company": "Selleck 中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "已定位该货号的中国区页面。可售包装、价格、税费和库存以供应方答复为准。",
+   "url": "https://www.selleck.cn/products/aspirin-acetylsalicylic-acid.html",
+   "contact": "400-668-6834 · info@selleck.cn",
+   "sku": "S3017"
+  },
+  {
+   "brand": "Selleck",
+   "company": "Selleck 中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "已定位该货号的中国区页面。可售包装、价格、税费和库存以供应方答复为准。",
+   "url": "https://www.selleck.cn/products/acetazolamide.html",
+   "contact": "400-668-6834 · info@selleck.cn",
+   "sku": "S4506"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "武汉三鹰生物技术有限公司",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "已定位该货号的中国区页面。可售包装、价格、税费和库存以供应方答复为准。",
+   "url": "https://www.ptgcn.com/products/GAPDH-Antibody-60004-1-Ig.htm",
+   "contact": "027-87531629 · Proteintech-CN@ptglab.com",
+   "sku": "60004-1-Ig"
+  },
+  {
+   "brand": "Promega",
+   "company": "北京照生莱博商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "北京",
+   "scope": "生命科学产品。进入官网后选择北京，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "北京",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "上海匠簇科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海",
+   "scope": "生命科学产品。进入官网后选择上海，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "上海",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "天津市莱博科技有限公司",
+   "type": "厂家列名",
+   "coverage": "天津",
+   "scope": "生命科学产品。进入官网后选择天津，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "天津",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "河北研几生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河北",
+   "scope": "生命科学产品。进入官网后选择河北，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "河北",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "山西赛奥生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "山西",
+   "scope": "生命科学产品。进入官网后选择山西，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "山西",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "内蒙古恒生生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "内蒙古",
+   "scope": "生命科学产品。进入官网后选择内蒙古，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "内蒙古",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "沈阳汇佰生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁",
+   "scope": "生命科学产品。进入官网后选择辽宁，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "辽宁",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "长春百奥商贸有限责任公司",
+   "type": "厂家列名",
+   "coverage": "吉林",
+   "scope": "生命科学产品。进入官网后选择吉林，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "吉林",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "南京厚百生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏",
+   "scope": "生命科学产品。进入官网后选择江苏，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "江苏",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "浙江普麦格生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江",
+   "scope": "生命科学产品。进入官网后选择浙江，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "浙江",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "安徽省鑫源祥生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽",
+   "scope": "生命科学产品。进入官网后选择安徽，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "安徽",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "厦门泰京生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "福建",
+   "scope": "生命科学产品。进入官网后选择福建，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "福建",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "安徽省鑫源祥生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "江西",
+   "scope": "生命科学产品。进入官网后选择江西，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "江西",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "济南凯晨生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "山东",
+   "scope": "生命科学产品。进入官网后选择山东，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "山东",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "郑州东格生物工程技术有限公司",
+   "type": "厂家列名",
+   "coverage": "河南",
+   "scope": "生命科学产品。进入官网后选择河南，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "河南",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "武汉天源慧达生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北",
+   "scope": "生命科学产品。进入官网后选择湖北，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "湖北",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "湖南晶科生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南",
+   "scope": "生命科学产品。进入官网后选择湖南，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "湖南",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "广州勤百科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东",
+   "scope": "生命科学产品。进入官网后选择广东，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "广东",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "广州勤百科技有限公司",
+   "type": "厂家列名",
+   "coverage": "海南",
+   "scope": "生命科学产品。进入官网后选择海南，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "海南",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "贵州明涵生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "贵州",
+   "scope": "生命科学产品。进入官网后选择贵州，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "贵州",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "云南泽浩商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "云南",
+   "scope": "生命科学产品。进入官网后选择云南，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "云南",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "西安印象生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西",
+   "scope": "生命科学产品。进入官网后选择陕西，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "陕西",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "甘肃宝信生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "甘肃",
+   "scope": "生命科学产品。进入官网后选择甘肃，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "甘肃",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Promega",
+   "company": "重庆荣达普麦生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆",
+   "scope": "生命科学产品。进入官网后选择重庆，按产品线核实。",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html",
+   "aliases": "普洛麦格 普洛梅格",
+   "region": "重庆",
+   "other": "https://www.promega.com.cn/c/local-sales/sales-contacts/"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "北京百诺威生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "北京"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "北京中科锐进科技有限责任公司",
+   "type": "厂家列名",
+   "coverage": "北京",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "北京"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "北京强欣博瑞生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "北京",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "北京"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "北京欣博盛生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "北京"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "上海拓然生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "上海"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "天津市莱博科技有限公司",
+   "type": "厂家列名",
+   "coverage": "天津",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "天津"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "重庆鼎国生物技术有限责任公司",
+   "type": "厂家列名",
+   "coverage": "重庆",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "重庆"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "重庆鼎今生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "重庆"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "石家庄市惠友生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河北",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "河北"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "山西柏生信科技信息有限公司",
+   "type": "厂家列名",
+   "coverage": "山西",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "山西"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "内蒙古昭程生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "内蒙古",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "内蒙古"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "沈阳万泽生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "辽宁"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "大连万泽贸易有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "辽宁"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "长春宝信生物科技有限责任公司",
+   "type": "厂家列名",
+   "coverage": "吉林",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "吉林"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "哈尔滨市芙拉瑞生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "黑龙江",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "黑龙江"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "南京迅贝生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏 · 江苏省除苏州、徐州地区",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "江苏",
+   "exceptCities": [
+    "苏州",
+    "徐州"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "麦吉科生物（江苏）有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏 · 江苏省除徐州",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "江苏",
+   "exceptCities": [
+    "徐州"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "无锡莱弗思生物实验器材有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏 · 苏州、无锡、南通",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "江苏",
+   "cities": [
+    "苏州",
+    "无锡",
+    "南通"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "徐州博立达生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏 · 徐州",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "江苏",
+   "cities": [
+    "徐州"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "杭州浩克生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江 · 除温州和宁波",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "浙江",
+   "exceptCities": [
+    "温州",
+    "宁波"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "浙江浩克世纪生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江 · 除温州和宁波",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "浙江",
+   "exceptCities": [
+    "温州",
+    "宁波"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "美谷生物科技（浙江）有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江 · 温州",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "浙江",
+   "cities": [
+    "温州"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "宁波航景生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江 · 宁波",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "浙江",
+   "cities": [
+    "宁波"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "合肥飒英斯生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "安徽"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "厦门万和信生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "福建 · 厦门",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "福建",
+   "cities": [
+    "厦门"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "福州沃森生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "福建 · 福州",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "福建",
+   "cities": [
+    "福州"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "南昌卓越生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "江西",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "江西"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "济南柠檬生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "山东",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "山东"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "河南天驰生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河南",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "河南"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "武汉凯胜生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "湖北"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "长沙维世尔生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "湖南"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "湖南晶科生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "湖南"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "广西卓一生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "广西",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "广西"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "桂林卓一生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广西",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "广西"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "海南青峰生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "海南",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "海南"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "四川生工科技有限公司",
+   "type": "厂家列名",
+   "coverage": "四川",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "四川"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "四川辰马生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "四川",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "四川"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "四川维奥鑫诚生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "四川",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "四川"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "贵阳超研远诚生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "贵州",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "贵州"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "贵州卓一生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "贵州",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "贵州"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "云南泽浩商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "云南",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "云南"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "西安壮志生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "陕西"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "西安安瑞科生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "陕西"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "兰州励合生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "甘肃",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "甘肃"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "青海宝信生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "青海",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "青海"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "银川润研生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "宁夏",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "宁夏"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "乌鲁木齐傲锐东源生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "新疆",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "新疆"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "广州创伟生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东 · 广州",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "广东",
+   "cities": [
+    "广州"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "广州真知生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东 · 广州",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "广东",
+   "cities": [
+    "广州"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "广州拓山生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东 · 广州",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "广东",
+   "cities": [
+    "广州"
+   ]
+  },
+  {
+   "brand": "Proteintech",
+   "company": "深圳研顺生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东 · 深圳",
+   "scope": "三鹰中国区名录。按原厂列明的服务范围核实具体抗体。",
+   "url": "https://ptgcn.com/contact/",
+   "aliases": "三鹰 武汉三鹰 PTG",
+   "region": "广东",
+   "cities": [
+    "深圳"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京成志科为生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "北京"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京敏泰元科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "北京"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京百灵克生物科技有限责任公司",
+   "type": "厂家列名",
+   "coverage": "北京",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "北京"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "北京"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "上海",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "上海",
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海拓然生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "上海"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海明睿生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "上海",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "上海"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "国药集团化学试剂有限公司",
+   "type": "厂家列名",
+   "coverage": "上海",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "上海"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京成志科为生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "天津 · 名录标注 天津",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "天津",
+   "mentioned": []
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京百灵克生物科技有限责任公司",
+   "type": "厂家列名",
+   "coverage": "天津 · 名录标注 天津",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "天津",
+   "mentioned": []
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "天津 · 名录标注 天津",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "天津",
+   "mentioned": [],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "天津 · 名录标注 天津",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "天津",
+   "mentioned": []
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "重庆泽恒生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "重庆"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆 · 名录标注 重庆",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "重庆",
+   "mentioned": [],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "河北 · 名录标注 石家庄",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "河北",
+   "mentioned": [
+    "石家庄"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河北",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "河北"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京百灵克生物科技有限责任公司",
+   "type": "厂家列名",
+   "coverage": "河北",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "河北"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "山西 · 名录标注 太原",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "山西",
+   "mentioned": [
+    "太原"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京成志科为生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "山西",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "山西"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "内蒙古 · 名录标注 北京",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "内蒙古",
+   "mentioned": [],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "内蒙古",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "内蒙古"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁 · 名录标注 沈阳、大连",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "辽宁",
+   "mentioned": [
+    "沈阳",
+    "大连"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "辽宁"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "吉林 · 名录标注 长春",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "吉林",
+   "mentioned": [
+    "长春"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "吉林 · 名录标注 长春",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "吉林",
+   "mentioned": [
+    "长春"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "黑龙江 · 名录标注 哈尔滨",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "黑龙江",
+   "mentioned": [
+    "哈尔滨"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "黑龙江",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "黑龙江"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "南京福麦斯生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏 · 名录标注 南京、苏州、无锡、南通",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "江苏",
+   "mentioned": [
+    "南京",
+    "苏州",
+    "无锡",
+    "南通"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海明睿生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏 · 名录标注 南京、苏州",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "江苏",
+   "mentioned": [
+    "南京",
+    "苏州"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏 · 名录标注 南京、苏州、无锡、扬州、徐州、南通",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "江苏",
+   "mentioned": [
+    "南京",
+    "苏州",
+    "无锡",
+    "扬州",
+    "徐州",
+    "南通"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "杭州柏迈行科技有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江 · 名录标注 杭州",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "浙江",
+   "mentioned": [
+    "杭州"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海拓然生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江 · 名录标注 杭州",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "浙江",
+   "mentioned": [
+    "杭州"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海明睿生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江 · 名录标注 杭州",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "浙江",
+   "mentioned": [
+    "杭州"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江 · 名录标注 杭州、温州",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "浙江",
+   "mentioned": [
+    "杭州",
+    "温州"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "合肥睿捷生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽 · 名录标注 芜湖、蚌埠",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "安徽",
+   "mentioned": [
+    "芜湖",
+    "蚌埠"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽 · 名录标注 合肥",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "安徽",
+   "mentioned": [
+    "合肥"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "厦门鹭隆生物科技发展有限公司",
+   "type": "厂家列名",
+   "coverage": "福建 · 名录标注 福州",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "福建",
+   "mentioned": [
+    "福州"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "杭州柏迈行科技有限公司",
+   "type": "厂家列名",
+   "coverage": "福建 · 名录标注 福州",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "福建",
+   "mentioned": [
+    "福州"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "南昌英骏科技开发有限公司",
+   "type": "厂家列名",
+   "coverage": "江西",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "江西"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "江西向鱼生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江西",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "江西"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "济南博尚生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "山东",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "山东"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "山东 · 名录标注 济南、青岛",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "山东",
+   "mentioned": [
+    "济南",
+    "青岛"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "山东 · 名录标注 济南",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "山东",
+   "mentioned": [
+    "济南"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "郑州赛默斯生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河南",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "河南"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河南",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "河南"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "河南 · 名录标注 郑州",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "河南",
+   "mentioned": [
+    "郑州"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "武汉启动子生物有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "湖北"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北 · 名录标注 武汉",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "湖北",
+   "mentioned": [
+    "武汉"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "广州聚研生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南 · 名录标注 长沙",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "湖南",
+   "mentioned": [
+    "长沙"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "长沙康合益生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "湖南"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "广州聚研生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "广东"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "广东 · 名录标注 广州、深圳",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "广东",
+   "mentioned": [
+    "广州",
+    "深圳"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "广州胜兴成生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "广东"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "广州聚研生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广西 · 名录标注 南宁",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "广西",
+   "mentioned": [
+    "南宁"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "广州聚研生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "海南",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "海南"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "四川鼎优生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "四川",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "四川"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "四川 · 名录标注 成都",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "四川",
+   "mentioned": [
+    "成都"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "贵州 · 名录标注 贵阳",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "贵州",
+   "mentioned": [
+    "贵阳"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "重庆泽恒生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "贵州",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "贵州"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "云南驰恩科技有限公司",
+   "type": "厂家列名",
+   "coverage": "云南",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "云南"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "云南 · 名录标注 昆明",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "云南",
+   "mentioned": [
+    "昆明"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "西藏 · 名录标注 北京",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "西藏",
+   "mentioned": [],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "西安热默尔生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "陕西"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "西安易飞生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "陕西"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西 · 名录标注 西安",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "陕西",
+   "mentioned": [
+    "西安"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "基因生物技术国际贸易（上海）有限公司",
+   "type": "厂家列名",
+   "coverage": "甘肃 · 名录标注 兰州",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "甘肃",
+   "mentioned": [
+    "兰州"
+   ]
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "甘肃",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "甘肃"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "青海 · 名录标注 西安",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "青海",
+   "mentioned": [],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "青海",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "青海"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "宁夏 · 名录标注 银川",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "宁夏",
+   "mentioned": [
+    "银川"
+   ],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Cell Signaling Technology",
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "新疆 · 名录标注 银川",
+   "scope": "按官网省区选择器列出。括号内城市可能是办事处，具体范围请复核。",
+   "url": "https://www.cellsignal.cn/about-us/contact-us",
+   "aliases": "CST 赛信通",
+   "region": "新疆",
+   "mentioned": [],
+   "shop": "https://www.univ-bio.com/",
+   "contact": "400-816-8068"
+  },
+  {
+   "brand": "Huabio",
+   "company": "北京丽科创欣生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "北京"
+  },
+  {
+   "brand": "Huabio",
+   "company": "北京科循生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "北京"
+  },
+  {
+   "brand": "Huabio",
+   "company": "北京飞默生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "北京"
+  },
+  {
+   "brand": "Huabio",
+   "company": "北京安诺拉生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "北京"
+  },
+  {
+   "brand": "Huabio",
+   "company": "上海文乐生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "上海"
+  },
+  {
+   "brand": "Huabio",
+   "company": "上海艾也生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "上海"
+  },
+  {
+   "brand": "Huabio",
+   "company": "天津普瑞思生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "天津市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "天津"
+  },
+  {
+   "brand": "Huabio",
+   "company": "重庆巴斯杰生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "重庆"
+  },
+  {
+   "brand": "Huabio",
+   "company": "重庆菁之微生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "重庆"
+  },
+  {
+   "brand": "Huabio",
+   "company": "重庆英纳特维生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "重庆"
+  },
+  {
+   "brand": "Huabio",
+   "company": "河北瑞帕特生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河北省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "河北"
+  },
+  {
+   "brand": "Huabio",
+   "company": "山西赛奥生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "山西省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "山西"
+  },
+  {
+   "brand": "Huabio",
+   "company": "内蒙古正源仪器设备有限公司",
+   "type": "厂家列名",
+   "coverage": "内蒙古自治区",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "内蒙古"
+  },
+  {
+   "brand": "Huabio",
+   "company": "沈阳力新生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁省沈阳市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "辽宁",
+   "cities": [
+    "沈阳"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "大连瑞宁生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁省大连市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "辽宁",
+   "cities": [
+    "大连"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "长春市久欣生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "吉林省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "吉林"
+  },
+  {
+   "brand": "Huabio",
+   "company": "黑龙江北国海基科技有限公司",
+   "type": "厂家列名",
+   "coverage": "黑龙江省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "黑龙江"
+  },
+  {
+   "brand": "Huabio",
+   "company": "苏州亿邦生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏省苏州市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "江苏",
+   "cities": [
+    "苏州"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "苏州中楚致远科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏省苏州市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "江苏",
+   "cities": [
+    "苏州"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "笛拜生物科技（南京）有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏省（除徐州、苏州）",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "江苏",
+   "exceptCities": [
+    "徐州",
+    "苏州"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "徐州药石生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏省徐州市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "江苏",
+   "cities": [
+    "徐州"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "宁波景希生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江省宁波市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "浙江",
+   "cities": [
+    "宁波"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "合肥伯医生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "安徽"
+  },
+  {
+   "brand": "Huabio",
+   "company": "合肥碧信生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "安徽"
+  },
+  {
+   "brand": "Huabio",
+   "company": "厦门心成生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "福建省厦门市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "福建",
+   "cities": [
+    "厦门"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "福州维森生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "福建省福州市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "福建",
+   "cities": [
+    "福州"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "厦门百赛生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "福建省厦门市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "福建",
+   "cities": [
+    "厦门"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "厦门泰京生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "福建省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "福建"
+  },
+  {
+   "brand": "Huabio",
+   "company": "江西帕索特克生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江西省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "江西"
+  },
+  {
+   "brand": "Huabio",
+   "company": "济南赛约尔生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "山东省（除青岛）",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "山东",
+   "exceptCities": [
+    "青岛"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "山东赛汶赛德生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "山东省除青岛",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "山东",
+   "exceptCities": [
+    "青岛"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "济南格因生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "山东省除青岛",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "山东",
+   "exceptCities": [
+    "青岛"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "山东晶鸿科学仪器有限公司",
+   "type": "厂家列名",
+   "coverage": "山东省除济南市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "山东",
+   "exceptCities": [
+    "济南"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "郑州百之奇生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河南省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "河南"
+  },
+  {
+   "brand": "Huabio",
+   "company": "郑州润研商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "河南省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "河南"
+  },
+  {
+   "brand": "Huabio",
+   "company": "物格生物科技（武汉）有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "湖北"
+  },
+  {
+   "brand": "Huabio",
+   "company": "武汉汇一科创生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "湖北"
+  },
+  {
+   "brand": "Huabio",
+   "company": "迪米特（武汉）生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "湖北"
+  },
+  {
+   "brand": "Huabio",
+   "company": "湖南科航生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "湖南"
+  },
+  {
+   "brand": "Huabio",
+   "company": "广州奥凯生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "广东"
+  },
+  {
+   "brand": "Huabio",
+   "company": "广州莱赛生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "广东"
+  },
+  {
+   "brand": "Huabio",
+   "company": "广州杰特伟生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "广东"
+  },
+  {
+   "brand": "Huabio",
+   "company": "广州松鼠生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "广东"
+  },
+  {
+   "brand": "Huabio",
+   "company": "广州新晋生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东省深圳市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "广东",
+   "cities": [
+    "深圳"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "南宁远航生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "广西壮族自治区",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "广西"
+  },
+  {
+   "brand": "Huabio",
+   "company": "广西威诺生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广西壮族自治区",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "广西"
+  },
+  {
+   "brand": "Huabio",
+   "company": "广西南宁壹棵松生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广西壮族自治区",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "广西"
+  },
+  {
+   "brand": "Huabio",
+   "company": "海南奋为生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "海南省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "海南"
+  },
+  {
+   "brand": "Huabio",
+   "company": "海南准一科技有限公司",
+   "type": "厂家列名",
+   "coverage": "海南省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "海南"
+  },
+  {
+   "brand": "Huabio",
+   "company": "成都博睿浩克生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "四川省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "四川"
+  },
+  {
+   "brand": "Huabio",
+   "company": "成都智悦双辰生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "四川省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "四川"
+  },
+  {
+   "brand": "Huabio",
+   "company": "贵州华远生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "贵州省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "贵州"
+  },
+  {
+   "brand": "Huabio",
+   "company": "贵州优恒生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "贵州省遵义市",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "贵州",
+   "cities": [
+    "遵义"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "云南迩润科技有限公司",
+   "type": "厂家列名",
+   "coverage": "云南省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "云南"
+  },
+  {
+   "brand": "Huabio",
+   "company": "西安裕丰生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西省（除杨凌）",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "陕西",
+   "exceptCities": [
+    "杨凌"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "陕西善都生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西省杨凌",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "陕西",
+   "cities": [
+    "杨凌"
+   ]
+  },
+  {
+   "brand": "Huabio",
+   "company": "兰州领先生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "甘肃省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "甘肃"
+  },
+  {
+   "brand": "Huabio",
+   "company": "宁夏兰柯生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "青海省",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "青海"
+  },
+  {
+   "brand": "Huabio",
+   "company": "宁夏中科基因检测有限公司",
+   "type": "厂家列名",
+   "coverage": "宁夏回族自治区",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "宁夏"
+  },
+  {
+   "brand": "Huabio",
+   "company": "新疆伊贝塔生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "新疆维吾尔自治区",
+   "scope": "仅限所列服务范围，具体货号另核。",
+   "url": "https://huabio.cn/distributors",
+   "aliases": "华安生物",
+   "region": "新疆"
+  },
+  {
+   "brand": "TCI",
+   "company": "梯希爱（上海）化成工业发展有限公司",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "分推荐、北方和南方名录。按普通生化分析用途及货号核对。",
+   "url": "https://www.tcichemicals.com/CN/zh/distributor/index",
+   "contact": "021-67121386 · Sales-CN@TCIchemicals.com",
+   "aliases": "东京化成 梯希爱 Tokyo Chemical Industry"
+  },
+  {
+   "brand": "TCI",
+   "company": "北京华威锐科化工有限公司",
+   "type": "厂家列名",
+   "coverage": "北京（名录所在地）",
+   "scope": "列于梯希爱中国大陆北方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/NorthDistributor",
+   "contact": "sales@hwrkchemical.com",
+   "aliases": "梯希爱 东京化成",
+   "region": "北京",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "北京迈瑞达科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京（名录所在地）",
+   "scope": "列于梯希爱中国大陆北方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/NorthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "北京",
+   "local": true,
+   "contact": "010-82387566"
+  },
+  {
+   "brand": "TCI",
+   "company": "天津一方供应链管理有限公司",
+   "type": "厂家列名",
+   "coverage": "天津（名录所在地）",
+   "scope": "列于梯希爱中国大陆北方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/NorthDistributor",
+   "contact": "support@yifanglab.com · 400-185-8866",
+   "aliases": "梯希爱 东京化成",
+   "region": "天津",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "奥淇科化医疗供应链管理服务（天津）有限公司",
+   "type": "厂家列名",
+   "coverage": "天津（名录所在地）",
+   "scope": "列于梯希爱中国大陆北方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/NorthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "天津",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "天津希恩思奥普德科技有限公司",
+   "type": "厂家列名",
+   "coverage": "天津（名录所在地）",
+   "scope": "列于梯希爱中国大陆北方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/NorthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "天津",
+   "local": true,
+   "contact": "022-59185900-6029"
+  },
+  {
+   "brand": "TCI",
+   "company": "河北中奥科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河北（名录所在地）",
+   "scope": "列于梯希爱中国大陆北方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/NorthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "河北",
+   "local": true,
+   "contact": "0311-89611673"
+  },
+  {
+   "brand": "TCI",
+   "company": "西安贝因生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西（名录所在地）",
+   "scope": "列于梯希爱中国大陆北方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/NorthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "陕西",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "西安汇硕生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西（名录所在地）",
+   "scope": "列于梯希爱中国大陆北方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/NorthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "陕西",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "上海腾准生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "上海",
+   "local": true,
+   "contact": "021-34053661"
+  },
+  {
+   "brand": "TCI",
+   "company": "上海创赛科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "contact": "order@canspecsci.com · 400-608-7598",
+   "aliases": "梯希爱 东京化成",
+   "region": "上海",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "上海捷世凯生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "contact": "sales@jskchem.com · 021-57520305",
+   "aliases": "梯希爱 东京化成",
+   "region": "上海",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "上海迈瑞尔生化科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "上海",
+   "local": true,
+   "contact": "400-635-6688"
+  },
+  {
+   "brand": "TCI",
+   "company": "安谱云实验用品（上海）有限公司",
+   "type": "厂家列名",
+   "coverage": "上海（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "contact": "techservice@anpel.com.cn · 021-64684886",
+   "aliases": "梯希爱 东京化成",
+   "region": "上海",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "赛恩科实验器材（济南）有限公司",
+   "type": "厂家列名",
+   "coverage": "山东（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "山东",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "南京晚晴化玻仪器有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "江苏",
+   "local": true,
+   "contact": "025-83211551"
+  },
+  {
+   "brand": "TCI",
+   "company": "实验谷（南京）信息科技发展有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "江苏",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "安徽优昇生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "安徽",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "合肥拜尔迪化学科技有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "安徽",
+   "local": true,
+   "contact": "0551-63425995"
+  },
+  {
+   "brand": "TCI",
+   "company": "杭州辰通生化科技有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "浙江",
+   "local": true,
+   "contact": "0571-85855156"
+  },
+  {
+   "brand": "TCI",
+   "company": "浙江常青化工有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "浙江",
+   "local": true,
+   "contact": "0571-86944399"
+  },
+  {
+   "brand": "TCI",
+   "company": "杭州艾科化工有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "浙江",
+   "local": true,
+   "contact": "0571-87131192"
+  },
+  {
+   "brand": "TCI",
+   "company": "宁波奥博科学仪器有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "浙江",
+   "local": true,
+   "contact": "0574-55120908"
+  },
+  {
+   "brand": "TCI",
+   "company": "南昌同康科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江西（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "江西",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "厦门市绿茵试剂玻仪有限公司",
+   "type": "厂家列名",
+   "coverage": "福建（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "福建",
+   "local": true,
+   "contact": "0592-5115599"
+  },
+  {
+   "brand": "TCI",
+   "company": "福州天美化工仪器设备有限公司",
+   "type": "厂家列名",
+   "coverage": "福建（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "福建",
+   "local": true,
+   "contact": "0591-83204883"
+  },
+  {
+   "brand": "TCI",
+   "company": "四川协力生物化学试剂有限公司",
+   "type": "厂家列名",
+   "coverage": "四川（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "四川",
+   "local": true,
+   "contact": "028-85151696"
+  },
+  {
+   "brand": "TCI",
+   "company": "绵阳市荣盛科技有限公司",
+   "type": "厂家列名",
+   "coverage": "四川（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "四川",
+   "local": true,
+   "contact": "0816-2377966"
+  },
+  {
+   "brand": "TCI",
+   "company": "昆明倍捷科技有限公司",
+   "type": "厂家列名",
+   "coverage": "云南（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "云南",
+   "local": true,
+   "contact": "400-966-5022"
+  },
+  {
+   "brand": "TCI",
+   "company": "铂锶钛贸易（重庆）有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "重庆",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "贵州兰博惠科科技有限公司",
+   "type": "厂家列名",
+   "coverage": "贵州（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "贵州",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "长沙隆和化玻实验用品有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "湖南",
+   "local": true,
+   "contact": "0731-85140809"
+  },
+  {
+   "brand": "TCI",
+   "company": "长沙市汇虹化玻仪器设备有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "湖南",
+   "local": true,
+   "contact": "0731-88308283"
+  },
+  {
+   "brand": "TCI",
+   "company": "武汉欣申试化工科技有限公司",
+   "type": "厂家列名",
+   "coverage": "湖北（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "湖北",
+   "local": true,
+   "contact": "027-87363782"
+  },
+  {
+   "brand": "TCI",
+   "company": "河南添工山合新材料有限公司",
+   "type": "厂家列名",
+   "coverage": "河南（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "河南",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "深圳市化试科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "广东",
+   "local": true,
+   "contact": "0755-26427577"
+  },
+  {
+   "brand": "TCI",
+   "company": "广州木然生化科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "广东",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "海口宇图科技有限公司",
+   "type": "厂家列名",
+   "coverage": "海南（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "海南",
+   "local": true,
+   "contact": "0898-66820289"
+  },
+  {
+   "brand": "TCI",
+   "company": "广西卓一甄选生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广西（名录所在地）",
+   "scope": "列于梯希爱中国大陆南方经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/SouthDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "广西",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "国药集团化学试剂有限公司",
+   "type": "厂家列名",
+   "coverage": "上海（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "上海",
+   "local": true,
+   "shop": "https://www.sinoreagent.com/",
+   "contact": "021-63219651"
+  },
+  {
+   "brand": "TCI",
+   "company": "国药集团化学试剂北京有限公司",
+   "type": "厂家列名",
+   "coverage": "北京（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "北京",
+   "local": true,
+   "contact": "010-58329212"
+  },
+  {
+   "brand": "TCI",
+   "company": "国药集团化学试剂沈阳有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "辽宁",
+   "local": true,
+   "contact": "024-23469335"
+  },
+  {
+   "brand": "TCI",
+   "company": "国药集团化学试剂苏州有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "江苏",
+   "local": true
+  },
+  {
+   "brand": "TCI",
+   "company": "国药集团化学试剂陕西有限公司",
+   "type": "厂家列名",
+   "coverage": "陕西（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "陕西",
+   "local": true,
+   "contact": "029-87206415"
+  },
+  {
+   "brand": "TCI",
+   "company": "国药集团化学试剂合肥有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "安徽",
+   "local": true,
+   "contact": "0551-64671586"
+  },
+  {
+   "brand": "TCI",
+   "company": "国药控股重庆化学试剂有限公司",
+   "type": "厂家列名",
+   "coverage": "重庆（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "重庆",
+   "local": true,
+   "contact": "023-63428299"
+  },
+  {
+   "brand": "TCI",
+   "company": "北京百灵威科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京、上海、广东（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "contact": "jkinfo@jkchemical.com · 400-666-7788",
+   "aliases": "梯希爱 东京化成",
+   "region": "北京、上海、广东",
+   "local": true,
+   "shop": "https://www.jkchemical.com/"
+  },
+  {
+   "brand": "TCI",
+   "company": "北京伊诺凯科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京、上海、广东（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "contact": "sales@inno-chem.com.cn · 400-810-7969",
+   "aliases": "梯希爱 东京化成",
+   "region": "北京、上海、广东",
+   "local": true,
+   "shop": "https://www.inno-chem.com.cn/"
+  },
+  {
+   "brand": "TCI",
+   "company": "安徽泽升科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "安徽",
+   "local": true,
+   "contact": "0556-5555758"
+  },
+  {
+   "brand": "TCI",
+   "company": "上海泰坦科技股份有限公司",
+   "type": "厂家列名",
+   "coverage": "上海（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "上海",
+   "local": true,
+   "shop": "https://www.tansoole.com/show/gsgk.html",
+   "contact": "400-111-6333"
+  },
+  {
+   "brand": "TCI",
+   "company": "上海正晃商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "上海（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "上海",
+   "local": true,
+   "contact": "021-60905268"
+  },
+  {
+   "brand": "TCI",
+   "company": "江苏星科元信息科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏（名录所在地）",
+   "scope": "列于梯希爱中国大陆推荐经销商名录。按普通分析品类询价。",
+   "url": "https://www.tcichemicals.com/CN/zh/users-guide/distributor/RecommendedDistributor",
+   "aliases": "梯希爱 东京化成",
+   "region": "江苏",
+   "local": true
+  },
+  {
+   "brand": "Santa Cruz Biotechnology",
+   "company": "Santa Cruz Biotechnology (Shanghai) Co., Ltd.",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "亚洲服务部在上海。按研究用抗体的完整货号和包装咨询。 原站可能限制访问。",
+   "url": "https://www.scbt.com/zh/customer-care/contact-us",
+   "contact": "021-6093-6350 · asia@scbio.cn",
+   "aliases": "SCBT Santa Cruz 圣克鲁斯"
+  },
+  {
+   "brand": "LICORbio",
+   "company": "基因有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "品牌中国页列名。复核目标分析产品是否包含在分销范围内。",
+   "url": "https://www.licorbio.com/cn",
+   "aliases": "LI-COR Biosciences LICOR Gene Company",
+   "shop": "https://www.genecompany.cn/",
+   "contact": "info@genecompany.com"
+  },
+  {
+   "brand": "MBL",
+   "company": "北京博尔迈生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "生命科学全球名录 China 栏，按研究用产品咨询。",
+   "url": "https://www.mblbio.com/bio/g/distributors/index.html",
+   "contact": "010-80707015 · info@mbl-china.cn",
+   "aliases": "MBL Beijing Biotech Medical Biological Laboratories",
+   "shop": "https://www.mbl-chinawide.cn/"
+  },
+  {
+   "brand": "Funakoshi",
+   "company": "FUJIFILM Wako (Guangzhou) Trading Corporation",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "原厂中国区名录列明广州窗口，须明确产品线。 原站可能限制访问。",
+   "url": "https://www.funakoshi.co.jp/exports/distributors",
+   "aliases": "和光 广州 富士胶片 富士胶片和光（广州）贸易有限公司",
+   "contact": "020-8732-6381",
+   "shop": "https://www.fujifilm.com/ffwk/en/about/group"
+  },
+  {
+   "brand": "Funakoshi",
+   "company": "欣博盛生物 / NeoBioscience",
+   "type": "厂家列名",
+   "coverage": "中国区，具体地区待核",
+   "scope": "原厂中国区名录列明深圳窗口。 原站可能限制访问。",
+   "url": "https://www.funakoshi.co.jp/exports/distributors",
+   "aliases": "NeoBioscience Technology 欣博盛 NBS",
+   "shop": "https://www.neobioscience.net/supports/ordering.html",
+   "contact": "0755-26755892-817"
+  },
+  {
+   "brand": "Agilent",
+   "company": "安捷伦中国 · 客户服务与经销查询",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "见官网 Columns & Supplies 栏，耗材与仪器的渠道不同。 原站可能限制访问。",
+   "url": "https://www.agilent.com/en/contact-us/china",
+   "contact": "400-820-3278",
+   "aliases": "安捷伦"
+  },
+  {
+   "brand": "Agilent",
+   "company": "喀斯玛商城 · 安捷伦渠道",
+   "type": "机构采购",
+   "coverage": "中国大陆",
+   "scope": "2022 年品牌公告曾列出色谱、光谱附件与耗材等。请在机构平台核实店铺和当前货号。 原站可能限制访问。",
+   "url": "https://www.agilent.com/cn/about/newsroom/presrel/2022/0919.html",
+   "aliases": "安捷伦 Casmart"
+  },
+  {
+   "brand": "Abbkine",
+   "company": "Abbkine 中国 · 分销商查询",
+   "type": "品牌查代理",
+   "coverage": "中国大陆",
+   "scope": "新页面列区域服务人员。旧版机构代理名单已不在该页展示，向品牌方复核指定单位和产品。",
+   "url": "https://www.abbkine.cn/pages/distributor",
+   "contact": "400-6800-830 · service@abbkine.com",
+   "aliases": "亚科因"
+  },
+  {
+   "brand": "综合渠道",
+   "company": "喀斯玛商城",
+   "type": "机构采购",
+   "coverage": "中国大陆",
+   "scope": "生命科学等分类可按品牌、货号、规格查询。通过单位采购系统核对权限和供应商。",
+   "url": "https://yxt.casmart.com.cn/head/headProTypeAllPage",
+   "aliases": "Casmart 科苑商城 中科院 喀斯玛",
+   "general": true,
+   "other": "https://kjc.ahtcm.edu.cn/info/1003/19141.htm"
+  },
+  {
+   "brand": "综合渠道",
+   "company": "泰坦科技 · 探索平台",
+   "type": "询价平台",
+   "coverage": "中国大陆",
+   "scope": "科研试剂与实验室用品。核对店铺主体和具体品牌授权。",
+   "url": "https://www.tansoole.com/show/gsgk.html",
+   "aliases": "上海泰坦科技股份有限公司 Tansoole",
+   "general": true,
+   "shop": "https://www.tansoole.com/"
+  },
+  {
+   "brand": "综合渠道",
+   "company": "百灵威商城",
+   "type": "询价平台",
+   "coverage": "中国大陆",
+   "scope": "支持普通生化和分析试剂检索。核实品牌、订货号和交货条件。",
+   "url": "https://www.jkchemical.com/",
+   "contact": "jkinfo@jkchemical.com",
+   "aliases": "北京百灵威科技有限公司 J&K J&K Scientific",
+   "general": true
+  },
+  {
+   "brand": "综合渠道",
+   "company": "伊诺凯",
+   "type": "询价平台",
+   "coverage": "中国大陆",
+   "scope": "生物与分析试剂订购入口。按货号咨询销售主体与包装。",
+   "url": "https://www.inno-chem.com.cn/",
+   "contact": "sales@inno-chem.com.cn",
+   "aliases": "InnoChem 北京伊诺凯科技有限公司",
+   "general": true
+  },
+  {
+   "brand": "综合渠道",
+   "company": "摩贝实验用品商城",
+   "type": "询价平台",
+   "coverage": "中国大陆",
+   "scope": "可查实验室试剂和耗材，供比价和查询供货主体。",
+   "url": "https://lab.molbase.cn/",
+   "aliases": "Molbase 摩贝网",
+   "general": true
+  },
+  {
+   "brand": "综合渠道",
+   "company": "拜力生物 · 进口试剂采购网",
+   "type": "询价平台",
+   "coverage": "中国大陆",
+   "scope": "进口抗体、普通分析试剂与实验用品。页面展示不证明逐款现货或授权。",
+   "url": "https://www.shijichina.com/",
+   "contact": "400-968-7988",
+   "aliases": "上海拜力生物科技有限公司 BIOLEAF",
+   "general": true
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://beyotime.com/goods.do?lcode3=001002006&method=lcode3",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "P0012",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/cn/zh/23225",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "23225",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://beyotime.com/goods.do?lcode3=001002006&method=lcode3",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "P0012S",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://beyotime.com/goods.do?lcode3=001002006&method=lcode3",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "P0010",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://beyotime.com/goods.do?lcode3=001002006&method=lcode3",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "P0006",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/cn/zh/23246",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "23246",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/cn/zh/23235",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "23235",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  },
+  {
+   "brand": "CWBIO",
+   "company": "康为世纪 · 在线订购",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.cwbio.com/product/detail/id/10290",
+   "contact": "400-0688-426",
+   "aliases": "康为世纪",
+   "sku": "CW2011S"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://beyotime.com/goods.do?lcode3=001002006&method=lcode3",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "P0007",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://beyotime.com/goods.do?lcode=001005003001&method=lcode",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "AF0006",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://beyotime.com/goods.do?lcode=001005003001&method=lcode",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "AF0003",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Proteintech",
+   "company": "武汉三鹰生物技术有限公司",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.ptgcn.com/products/Pan-Actin-Antibody-66009-1-Ig.htm",
+   "contact": "027-87531629 · Proteintech-CN@ptglab.com",
+   "aliases": "三鹰 Proteintech PTG",
+   "sku": "66009-1-Ig",
+   "shop": "https://www.ptgcn.com/"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://beyotime.com/goods.do?lcode3=001004001&method=lcode3",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "S0026",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/cn/zh/A22066",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "A22066",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://beyotime.com/goods.do?lcode3=001004001&method=lcode3",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "S0027",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://beyotime.com/goods.do?lcode3=003001002&method=lcode3",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "FTIP620-10bxs",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/94052300",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "94052300",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://beyotime.com/goods.do?lcode3=003001003&method=hc_lcode3",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "FPT010",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Beyotime",
+   "company": "碧云天 · 中国官网",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国官网分类页，按完整货号定位，注意规格后缀。",
+   "url": "https://r.beyotime.com/goods.do?lcode=001002004002&method=lcode",
+   "aliases": "碧云天 碧云天生物技术",
+   "sku": "P1005",
+   "shop": "https://www.beyotime.com/"
+  },
+  {
+   "brand": "Promega",
+   "company": "普洛麦格（北京）生物技术有限公司",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国微网站列出此货号，按地区联系授权渠道询价。",
+   "url": "https://minisite.promega.com.cn/content/details99_2728.html",
+   "contact": "010-58256268 · info@promega.com.cn",
+   "aliases": "普洛麦格 普洛梅格",
+   "sku": "G7570",
+   "shop": "https://minisite.promega.com.cn/purchase/index395.html"
+  },
+  {
+   "brand": "Sigma-Aldrich",
+   "company": "默克生命科学中国站",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "中国区英文商品页列明货号和参考物质，机构价格需登录确认。",
+   "url": "https://www.sigmaaldrich.cn/CN/en/product/sial/56396",
+   "contact": "400-620-3333 · ordercn@merckgroup.com",
+   "aliases": "默克 西格玛 Caffeine TraceCERT",
+   "sku": "56396",
+   "shop": "https://www.sigmaaldrich.cn/CN/zh"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国 · 先复核地区限制",
+   "type": "地区限制",
+   "coverage": "中国大陆",
+   "scope": "官网中国区历史页面曾提示 23209 在访问地区无法订购。当前页面未确认恢复，勿按日本站报价推定国内在售。请向品牌客服复核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/cn/en/23209",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 Pierce BSA 白蛋白",
+   "sku": "23209",
+   "shop": "https://www.thermofisher.cn/cn/zh/home/china/Anti-counterfeit-and-Gray-Market.html",
+   "other": "https://www.thermofisher.cn/order/catalog/product/cn/zh/23209"
+  },
+  {
+   "brand": "综合渠道",
+   "company": "达科为生物城",
+   "type": "询价平台",
+   "coverage": "中国大陆",
+   "scope": "达科为官网列出生物城。独立商城本次连接未确认，可先从公司网站或业务总机查询。",
+   "url": "https://www.dakewe.com/about/introduction/index.html",
+   "contact": "400-630-4366",
+   "aliases": "Dakewe 达科为 Bio-City 深圳市达科为生物技术股份有限公司",
+   "general": true
+  },
+  {
+   "brand": "FUJIFILM Wako",
+   "company": "富士胶片和光（广州）贸易有限公司",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "集团网站列名广州贸易公司，可从广州和上海窗口咨询普通分析试剂。",
+   "url": "https://www.fujifilm.com/ffwk/en/about/group",
+   "contact": "020-8732-6381 · 021-6288-4751",
+   "aliases": "Wako 和光 纯药 富士胶片"
+  },
+  {
+   "brand": "Bio-Rad",
+   "company": "伯乐生命医学产品（上海）有限公司",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "中国区原厂资料末页列出上海办公室。联系其确认当前销售主体和地区。资料下载可能受限。",
+   "url": "https://www.bio-rad.com/webroot/web/pdf/lsr/literature/Bulletin_7284_CN.pdf",
+   "contact": "021-6169-8500 · 400-820-3630",
+   "aliases": "BioRad 伯乐"
+  },
+  {
+   "brand": "Cytiva",
+   "company": "思拓凡中国 · 客服转询",
+   "type": "品牌订购",
+   "coverage": "中国大陆",
+   "scope": "中国站客服与技术热线。需另行确认销售窗口和订货主体。",
+   "url": "https://learning.cytivalifesciences.com.cn/academia/contact-us/",
+   "contact": "400-810-9118（技术咨询）",
+   "aliases": "思拓凡 GE Healthcare Life Sciences"
+  },
+  {
+   "brand": "ABclonal",
+   "company": "北京英基生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "北京 · 东城区、西城区、朝阳区、丰台区、石景山区、门头沟区、房山区、通州区、顺义区、昌平区、大兴区、平谷区、怀柔区",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "北京",
+   "cities": [
+    "东城区",
+    "西城区",
+    "朝阳区",
+    "丰台区",
+    "石景山区",
+    "门头沟区",
+    "房山区",
+    "通州区",
+    "顺义区",
+    "昌平区",
+    "大兴区",
+    "平谷区",
+    "怀柔区"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "上海英基生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "上海 · 黄浦区、徐汇区、长宁区、静安区、普陀区、虹口区、杨浦区、闵行区、宝山区、嘉定区、浦东新区、金山区、松江区、奉贤区、青浦区",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "上海",
+   "cities": [
+    "黄浦区",
+    "徐汇区",
+    "长宁区",
+    "静安区",
+    "普陀区",
+    "虹口区",
+    "杨浦区",
+    "闵行区",
+    "宝山区",
+    "嘉定区",
+    "浦东新区",
+    "金山区",
+    "松江区",
+    "奉贤区",
+    "青浦区"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司天津分公司",
+   "type": "品牌订购",
+   "coverage": "天津 · 和平区、河东区、河西区、南开区、河北区、滨海新区、东丽区、西青区、津南区、北辰区、宁河区、武清区、宝坻区",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "天津",
+   "cities": [
+    "和平区",
+    "河东区",
+    "河西区",
+    "南开区",
+    "河北区",
+    "滨海新区",
+    "东丽区",
+    "西青区",
+    "津南区",
+    "北辰区",
+    "宁河区",
+    "武清区",
+    "宝坻区"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司重庆分公司",
+   "type": "品牌订购",
+   "coverage": "重庆 · 万州区、涪陵区、渝中区、大渡口区、江北区、沙坪坝区、九龙坡区、南岸区、北碚区、渝北区、巴南区、长寿区、城口县、丰都县、垫江县、忠县、云阳县、奉节县、巫山县、巫溪县、黔江区、石柱土家族自治县、秀山土家族苗族自治县、酉阳土家族苗族自治县、彭水苗族土家族自治县、江津区、合川区、永川区、南川区",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "重庆",
+   "cities": [
+    "万州区",
+    "涪陵区",
+    "渝中区",
+    "大渡口区",
+    "江北区",
+    "沙坪坝区",
+    "九龙坡区",
+    "南岸区",
+    "北碚区",
+    "渝北区",
+    "巴南区",
+    "长寿区",
+    "城口县",
+    "丰都县",
+    "垫江县",
+    "忠县",
+    "云阳县",
+    "奉节县",
+    "巫山县",
+    "巫溪县",
+    "黔江区",
+    "石柱土家族自治县",
+    "秀山土家族苗族自治县",
+    "酉阳土家族苗族自治县",
+    "彭水苗族土家族自治县",
+    "江津区",
+    "合川区",
+    "永川区",
+    "南川区"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "河北瑞帕特生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河北 · 石家庄、唐山、秦皇岛、邯郸、邢台、保定、张家口、承德、沧州、廊坊、衡水",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "河北",
+   "cities": [
+    "石家庄",
+    "唐山",
+    "秦皇岛",
+    "邯郸",
+    "邢台",
+    "保定",
+    "张家口",
+    "承德",
+    "沧州",
+    "廊坊",
+    "衡水"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "河北贝博实验用品有限公司",
+   "type": "厂家列名",
+   "coverage": "河北 · 石家庄、唐山、秦皇岛、邯郸、邢台、保定、张家口、承德、沧州、廊坊、衡水",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "河北",
+   "cities": [
+    "石家庄",
+    "唐山",
+    "秦皇岛",
+    "邯郸",
+    "邢台",
+    "保定",
+    "张家口",
+    "承德",
+    "沧州",
+    "廊坊",
+    "衡水"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "河北梵禾生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河北 · 石家庄、唐山、秦皇岛、邯郸、邢台、保定、张家口、承德、沧州、廊坊、衡水",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "河北",
+   "cities": [
+    "石家庄",
+    "唐山",
+    "秦皇岛",
+    "邯郸",
+    "邢台",
+    "保定",
+    "张家口",
+    "承德",
+    "沧州",
+    "廊坊",
+    "衡水"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "太原市正合生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "山西 · 太原、大同、阳泉、长治、晋城、朔州、晋中、运城、忻州、临汾、吕梁",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "山西",
+   "cities": [
+    "太原",
+    "大同",
+    "阳泉",
+    "长治",
+    "晋城",
+    "朔州",
+    "晋中",
+    "运城",
+    "忻州",
+    "临汾",
+    "吕梁"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "内蒙古宝信生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "内蒙古 · 呼和浩特",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "内蒙古",
+   "cities": [
+    "呼和浩特"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "内蒙古科思耐生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "内蒙古 · 呼和浩特",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "内蒙古",
+   "cities": [
+    "呼和浩特"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "辽宁吉加生物科技有限责任公司",
+   "type": "厂家列名",
+   "coverage": "辽宁 · 沈阳",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "辽宁",
+   "cities": [
+    "沈阳"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "沈阳知凡生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁 · 沈阳",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "辽宁",
+   "cities": [
+    "沈阳"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "大连绿竹科技有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁 · 大连",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "辽宁",
+   "cities": [
+    "大连"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "大连富斯特生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "辽宁 · 大连",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "辽宁",
+   "cities": [
+    "大连"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "黑龙江久丰生物工程有限公司",
+   "type": "厂家列名",
+   "coverage": "黑龙江 · 哈尔滨",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "黑龙江",
+   "cities": [
+    "哈尔滨"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司南京分公司",
+   "type": "品牌订购",
+   "coverage": "江苏 · 南京",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "江苏",
+   "cities": [
+    "南京"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "苏州简舟生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江苏 · 无锡、徐州、常州、苏州、南通、连云港、淮安、扬州、泰州、宿迁",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "江苏",
+   "cities": [
+    "无锡",
+    "徐州",
+    "常州",
+    "苏州",
+    "南通",
+    "连云港",
+    "淮安",
+    "扬州",
+    "泰州",
+    "宿迁"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司杭州分公司",
+   "type": "品牌订购",
+   "coverage": "浙江 · 杭州",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "浙江",
+   "cities": [
+    "杭州"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "宁波市镇海百川生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江 · 宁波",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "浙江",
+   "cities": [
+    "宁波"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "温州市锐起生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "浙江 · 温州",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "浙江",
+   "cities": [
+    "温州"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "合肥创沃行生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "安徽 · 合肥",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "安徽",
+   "cities": [
+    "合肥"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司合肥分公司",
+   "type": "品牌订购",
+   "coverage": "安徽 · 芜湖、蚌埠、淮南、马鞍山、淮北、铜陵、安庆、黄山、滁州、阜阳、宿州、六安、亳州、池州、宣城",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "安徽",
+   "cities": [
+    "芜湖",
+    "蚌埠",
+    "淮南",
+    "马鞍山",
+    "淮北",
+    "铜陵",
+    "安庆",
+    "黄山",
+    "滁州",
+    "阜阳",
+    "宿州",
+    "六安",
+    "亳州",
+    "池州",
+    "宣城"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "福州中科新创生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "福建 · 福州",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "福建",
+   "cities": [
+    "福州"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司厦门分公司",
+   "type": "品牌订购",
+   "coverage": "福建 · 厦门",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "福建",
+   "cities": [
+    "厦门"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "南昌奥迈生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "江西 · 南昌、景德镇、萍乡、九江、新余、鹰潭、赣州、吉安、宜春、抚州、上饶",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "江西",
+   "cities": [
+    "南昌",
+    "景德镇",
+    "萍乡",
+    "九江",
+    "新余",
+    "鹰潭",
+    "赣州",
+    "吉安",
+    "宜春",
+    "抚州",
+    "上饶"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司济南分公司",
+   "type": "品牌订购",
+   "coverage": "山东 · 济南、淄博、枣庄、济宁、泰安、临沂、德州、聊城、滨州、菏泽",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "山东",
+   "cities": [
+    "济南",
+    "淄博",
+    "枣庄",
+    "济宁",
+    "泰安",
+    "临沂",
+    "德州",
+    "聊城",
+    "滨州",
+    "菏泽"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "济南鼎国生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "山东 · 济南",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "山东",
+   "cities": [
+    "济南"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "青岛俫福赛斯生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "山东 · 青岛、烟台、潍坊、威海、日照",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "山东",
+   "cities": [
+    "青岛",
+    "烟台",
+    "潍坊",
+    "威海",
+    "日照"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "河南巨蓝生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "河南 · 郑州、开封、洛阳、平顶山、安阳、鹤壁、新乡、焦作、濮阳、许昌、漯河、三门峡、南阳、商丘、信阳、周口、驻马店、济源",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "河南",
+   "cities": [
+    "郑州",
+    "开封",
+    "洛阳",
+    "平顶山",
+    "安阳",
+    "鹤壁",
+    "新乡",
+    "焦作",
+    "濮阳",
+    "许昌",
+    "漯河",
+    "三门峡",
+    "南阳",
+    "商丘",
+    "信阳",
+    "周口",
+    "驻马店",
+    "济源"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司长沙分公司",
+   "type": "品牌订购",
+   "coverage": "湖南 · 长沙、株洲、湘潭、衡阳、邵阳、岳阳、常德、张家界、益阳、郴州、永州、怀化、娄底、湘西",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "湖南",
+   "cities": [
+    "长沙",
+    "株洲",
+    "湘潭",
+    "衡阳",
+    "邵阳",
+    "岳阳",
+    "常德",
+    "张家界",
+    "益阳",
+    "郴州",
+    "永州",
+    "怀化",
+    "娄底",
+    "湘西"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "长沙鼎国生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "湖南 · 长沙、株洲、湘潭、衡阳、邵阳、岳阳、常德、张家界、益阳、郴州、永州、怀化、娄底、湘西",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "湖南",
+   "cities": [
+    "长沙",
+    "株洲",
+    "湘潭",
+    "衡阳",
+    "邵阳",
+    "岳阳",
+    "常德",
+    "张家界",
+    "益阳",
+    "郴州",
+    "永州",
+    "怀化",
+    "娄底",
+    "湘西"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司广州分公司",
+   "type": "品牌订购",
+   "coverage": "广东 · 广州",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "广东",
+   "cities": [
+    "广州"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "广州励德生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东 · 广州",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "广东",
+   "cities": [
+    "广州"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "深圳艾普诺生物医疗科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东 · 深圳",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "广东",
+   "cities": [
+    "深圳"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "深圳市瑞鑫生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广东 · 深圳",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "广东",
+   "cities": [
+    "深圳"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "南宁市葆顺生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "广西 · 南宁",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "广西",
+   "cities": [
+    "南宁"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "赛信（海南）生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "海南 · 海口、三亚、五指山、琼海、儋州、文昌、万宁、东方",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "海南",
+   "cities": [
+    "海口",
+    "三亚",
+    "五指山",
+    "琼海",
+    "儋州",
+    "文昌",
+    "万宁",
+    "东方"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司成都分公司",
+   "type": "品牌订购",
+   "coverage": "四川 · 成都",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "四川",
+   "cities": [
+    "成都"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "贵州爱瑞达生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "贵州 · 贵阳、六盘水、遵义、安顺、铜仁、黔西南、毕节、黔东南、黔南",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "贵州",
+   "cities": [
+    "贵阳",
+    "六盘水",
+    "遵义",
+    "安顺",
+    "铜仁",
+    "黔西南",
+    "毕节",
+    "黔东南",
+    "黔南"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "贵州奥怡生物技术有限公司",
+   "type": "厂家列名",
+   "coverage": "贵州 · 贵阳、六盘水、遵义、安顺、铜仁、黔西南、毕节、黔东南、黔南",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "贵州",
+   "cities": [
+    "贵阳",
+    "六盘水",
+    "遵义",
+    "安顺",
+    "铜仁",
+    "黔西南",
+    "毕节",
+    "黔东南",
+    "黔南"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "昆明耀本商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "云南 · 昆明、曲靖、玉溪、保山、昭通、丽江、普洱、临沧、楚雄、红河、文山、西双版纳、大理、德宏、迪庆",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "云南",
+   "cities": [
+    "昆明",
+    "曲靖",
+    "玉溪",
+    "保山",
+    "昭通",
+    "丽江",
+    "普洱",
+    "临沧",
+    "楚雄",
+    "红河",
+    "文山",
+    "西双版纳",
+    "大理",
+    "德宏",
+    "迪庆"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "云南罗德宝生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "云南 · 昆明、曲靖、玉溪、保山、昭通、丽江、普洱、临沧、楚雄、红河、文山、西双版纳、大理、德宏、迪庆",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "云南",
+   "cities": [
+    "昆明",
+    "曲靖",
+    "玉溪",
+    "保山",
+    "昭通",
+    "丽江",
+    "普洱",
+    "临沧",
+    "楚雄",
+    "红河",
+    "文山",
+    "西双版纳",
+    "大理",
+    "德宏",
+    "迪庆"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司西安分公司",
+   "type": "品牌订购",
+   "coverage": "陕西 · 西安",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "陕西",
+   "cities": [
+    "西安"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司西安分公司",
+   "type": "品牌订购",
+   "coverage": "甘肃 · 兰州",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "甘肃",
+   "cities": [
+    "兰州"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司西安分公司",
+   "type": "品牌订购",
+   "coverage": "青海 · 西宁",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "青海",
+   "cities": [
+    "西宁"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "青海百赛商贸有限公司",
+   "type": "厂家列名",
+   "coverage": "青海 · 西宁、海东、海北、黄南、果洛、玉树",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "青海",
+   "cities": [
+    "西宁",
+    "海东",
+    "海北",
+    "黄南",
+    "果洛",
+    "玉树"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司西安分公司",
+   "type": "品牌订购",
+   "coverage": "宁夏 · 银川",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "宁夏",
+   "cities": [
+    "银川"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "宁夏哈维生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "宁夏 · 银川",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "宁夏",
+   "cities": [
+    "银川"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "武汉爱博泰克生物科技有限公司西安分公司",
+   "type": "品牌订购",
+   "coverage": "新疆 · 乌鲁木齐",
+   "scope": "品牌分公司窗口。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "新疆",
+   "cities": [
+    "乌鲁木齐"
+   ]
+  },
+  {
+   "brand": "ABclonal",
+   "company": "新疆华普泰克生物科技有限公司",
+   "type": "厂家列名",
+   "coverage": "新疆 · 乌鲁木齐",
+   "scope": "厂家区域检索列名，部分结果指定服务机构或销售部门。限所列查询地，按机构和产品线在官网再核实。",
+   "url": "https://abclonal.com.cn/contact-us/",
+   "aliases": "爱博泰克",
+   "region": "新疆",
+   "cities": [
+    "乌鲁木齐"
+   ]
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/cn/zh/23227",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "23227",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/94052000",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "94052000",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/94052100",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "94052100",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/94052200",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "94052200",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/94052350",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "94052350",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/94052410",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "94052410",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  },
+  {
+   "brand": "Thermo Fisher",
+   "company": "赛默飞中国",
+   "type": "国内商品页",
+   "coverage": "中国大陆",
+   "scope": "官网中国区货号页，价格、税费和库存另核。",
+   "url": "https://www.thermofisher.cn/order/catalog/product/94052550",
+   "contact": "400-820-8982",
+   "aliases": "赛默飞 赛默飞世尔 Thermo Scientific Invitrogen Pierce Gibco Fisher Scientific",
+   "sku": "94052550",
+   "shop": "https://www.thermofisher.cn/store/v2/quick-order"
+  }
+ ],
+ "providers": [
+  {
+   "company": "武汉艾美捷科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商目录列出该品牌。须向原厂核实授权、经销范围与有效期。",
+   "url": "https://www.amyjet.com/brand/",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "AmyJet 艾美捷",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "company": "武汉艾美捷科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商目录列出该品牌。须向原厂核实授权、经销范围与有效期。",
+   "url": "https://www.amyjet.com/brand/index_2.shtml",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "AmyJet 艾美捷",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "company": "武汉艾美捷科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商目录列出该品牌。须向原厂核实授权、经销范围与有效期。",
+   "url": "https://www.amyjet.com/brand/index_3.shtml",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "AmyJet 艾美捷",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "company": "武汉艾美捷科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商目录列出该品牌。须向原厂核实授权、经销范围与有效期。",
+   "url": "https://www.amyjet.com/brand/index_3.shtml",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "AmyJet 艾美捷 东京化成 梯希爱",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "company": "武汉艾美捷科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商目录列出该品牌。须向原厂核实授权、经销范围与有效期。",
+   "url": "https://www.amyjet.com/brand/index_4.shtml",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "AmyJet 艾美捷",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "company": "武汉艾美捷科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商目录列出该品牌。须向原厂核实授权、经销范围与有效期。",
+   "url": "https://www.amyjet.com/brand/index_5.shtml",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "AmyJet 艾美捷",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "company": "武汉艾美捷科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商目录列出该品牌。须向原厂核实授权、经销范围与有效期。",
+   "url": "https://www.amyjet.com/brand/index_6.shtml",
+   "contact": "sales@amyjet.com · 400-6800-868",
+   "aliases": "AmyJet 艾美捷",
+   "shop": "https://www.amyjet.com/"
+  },
+  {
+   "company": "北京泽平科技有限责任公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商于 2026-06-17 公告列名，授权范围、有效期和具体产品请向原厂复核。",
+   "url": "https://www.bjzeping.com/page/zxzx_con.aspx?Id=EB3D703A47E68890&NewsId=B40F55B28FBADDF3",
+   "contact": "sales@bjzeping.com",
+   "aliases": "艾博抗 北京泽平"
+  },
+  {
+   "company": "北京泽平科技有限责任公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商于 2026-06-17 公告列名，授权范围、有效期和具体产品请向原厂复核。",
+   "url": "https://www.bjzeping.com/page/zxzx_con.aspx?Id=EB3D703A47E68890&NewsId=B40F55B28FBADDF3",
+   "contact": "sales@bjzeping.com",
+   "aliases": "思拓凡 北京泽平"
+  },
+  {
+   "company": "北京泽平科技有限责任公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商于 2026-06-17 公告列名，授权范围、有效期和具体产品请向原厂复核。",
+   "url": "https://www.bjzeping.com/page/zxzx_con.aspx?Id=EB3D703A47E68890&NewsId=B40F55B28FBADDF3",
+   "contact": "sales@bjzeping.com",
+   "aliases": "颇尔 北京泽平"
+  },
+  {
+   "company": "北京泽平科技有限责任公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商于 2026-06-17 公告列名，授权范围、有效期和具体产品请向原厂复核。",
+   "url": "https://www.bjzeping.com/page/zxzx_con.aspx?Id=EB3D703A47E68890&NewsId=B40F55B28FBADDF3",
+   "contact": "sales@bjzeping.com",
+   "aliases": " 北京泽平"
+  },
+  {
+   "company": "北京泽平科技有限责任公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商于 2026-06-17 公告列名，授权范围、有效期和具体产品请向原厂复核。",
+   "url": "https://www.bjzeping.com/page/zxzx_con.aspx?Id=EB3D703A47E68890&NewsId=B40F55B28FBADDF3",
+   "contact": "sales@bjzeping.com",
+   "aliases": "海克隆 北京泽平"
+  },
+  {
+   "company": "北京泽平科技有限责任公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商于 2026-06-17 公告列名，授权范围、有效期和具体产品请向原厂复核。",
+   "url": "https://www.bjzeping.com/page/zxzx_con.aspx?Id=EB3D703A47E68890&NewsId=B40F55B28FBADDF3",
+   "contact": "sales@bjzeping.com",
+   "aliases": "沃特曼 北京泽平"
+  },
+  {
+   "company": "上海优宁维生物科技股份有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商品牌介绍，原文页可能跳转。需在商城检索并确认授权和具体货号。",
+   "url": "https://univ.biomart.cn/news/3275805.htm",
+   "contact": "400-816-8068",
+   "aliases": "优宁维 Univ-bio",
+   "shop": "https://www.univ-bio.com/"
+  },
+  {
+   "company": "上海拜力生物科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商首页展示该品牌样品。逐款核实供货及授权期限。",
+   "url": "https://www.shijichina.com/",
+   "contact": "400-968-7988",
+   "aliases": "BioLeaf 拜力 Quidel"
+  },
+  {
+   "company": "上海拜力生物科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商首页展示该品牌样品。逐款核实供货及授权期限。",
+   "url": "https://www.shijichina.com/",
+   "contact": "400-968-7988",
+   "aliases": "BioLeaf 拜力 Swant"
+  },
+  {
+   "company": "上海拜力生物科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商首页展示该品牌样品。逐款核实供货及授权期限。",
+   "url": "https://www.shijichina.com/",
+   "contact": "400-968-7988",
+   "aliases": "BioLeaf 拜力 Svar Life Science"
+  },
+  {
+   "company": "上海拜力生物科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商首页展示该品牌样品。逐款核实供货及授权期限。",
+   "url": "https://www.shijichina.com/",
+   "contact": "400-968-7988",
+   "aliases": "BioLeaf 拜力 Pel-Freez"
+  },
+  {
+   "company": "上海拜力生物科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商首页展示该品牌样品。逐款核实供货及授权期限。",
+   "url": "https://www.shijichina.com/",
+   "contact": "400-968-7988",
+   "aliases": "BioLeaf 拜力 GeminiBio"
+  },
+  {
+   "company": "上海拜力生物科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商首页展示该品牌样品。逐款核实供货及授权期限。",
+   "url": "https://www.shijichina.com/",
+   "contact": "400-968-7988",
+   "aliases": "BioLeaf 拜力 Emfret"
+  },
+  {
+   "company": "上海拜力生物科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商首页展示该品牌样品。逐款核实供货及授权期限。",
+   "url": "https://www.shijichina.com/",
+   "contact": "400-968-7988",
+   "aliases": "BioLeaf 拜力 ROSSIX"
+  },
+  {
+   "company": "上海拜力生物科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商首页展示该品牌样品。逐款核实供货及授权期限。",
+   "url": "https://www.shijichina.com/",
+   "contact": "400-968-7988",
+   "aliases": "BioLeaf 拜力 Quansys Biosciences"
+  },
+  {
+   "company": "上海拜力生物科技有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "供应商首页展示该品牌样品。逐款核实供货及授权期限。",
+   "url": "https://www.shijichina.com/",
+   "contact": "400-968-7988",
+   "aliases": "BioLeaf 拜力 MiTeGen"
+  },
+  {
+   "company": "深圳市达科为生物技术股份有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "公司自述涉及该品牌，分公司、销售范围和授权时效请向品牌方核对。",
+   "url": "https://www.dakewe.com/shengwukeji.html",
+   "contact": "400-630-4366",
+   "aliases": "Dakewe 达科为"
+  },
+  {
+   "company": "深圳市达科为生物技术股份有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "公司自述涉及该品牌，分公司、销售范围和授权时效请向品牌方核对。",
+   "url": "https://www.dakewe.com/shengwukeji.html",
+   "contact": "400-630-4366",
+   "aliases": "Dakewe 达科为 HycultBiotech"
+  },
+  {
+   "company": "深圳市达科为生物技术股份有限公司",
+   "type": "供应商目录",
+   "coverage": "中国区，具体地区待核",
+   "scope": "公司自述涉及该品牌，分公司、销售范围和授权时效请向品牌方核对。",
+   "url": "https://www.dakewe.com/about/introduction/index.html",
+   "contact": "400-630-4366",
+   "aliases": "Dakewe 达科为"
+  },
+  {
+   "company": "上海华雅思创生物科技有限公司",
+   "type": "供应商目录",
+   "coverage": "江苏、浙江、上海、福建、江西、安徽",
+   "scope": "供方曾披露华东六省市部分抗体渠道。属供应商自述，须核实上游授权链、覆盖地区和期限。",
+   "url": "https://www.hyscbio.com/products/show35544731.html",
+   "aliases": "上海华雅思创",
+   "region": "江苏、浙江、上海、福建、江西、安徽"
+  }
+ ],
+ "list": [
+  [
+   "PhytoTech Labs",
+   0
+  ],
+  [
+   "AlphaThera",
+   0
+  ],
+  [
+   "BIOREBA",
+   0
+  ],
+  [
+   "Montana Molecular",
+   0
+  ],
+  [
+   "nanoComposix",
+   0
+  ],
+  [
+   "InBio",
+   0
+  ],
+  [
+   "TribioScience",
+   0
+  ],
+  [
+   "Assaypro",
+   0
+  ],
+  [
+   "BaseClick",
+   0
+  ],
+  [
+   "Bethyl Laboratories",
+   0
+  ],
+  [
+   "Abiel",
+   0
+  ],
+  [
+   "ImmunoSpot-CTL",
+   0
+  ],
+  [
+   "Biogradetech",
+   0
+  ],
+  [
+   "PanReac AppliChem",
+   0
+  ],
+  [
+   "7TM Antibodies",
+   0
+  ],
+  [
+   "Larodan",
+   0
+  ],
+  [
+   "Spirochrome",
+   0
+  ],
+  [
+   "Immudex",
+   0
+  ],
+  [
+   "Amsbio",
+   0
+  ],
+  [
+   "NanoTag",
+   0
+  ],
+  [
+   "Life Chemicals",
+   0
+  ],
+  [
+   "JaICA",
+   0
+  ],
+  [
+   "BioThema",
+   0
+  ],
+  [
+   "Ansh Labs",
+   0
+  ],
+  [
+   "Kainos Laboratories",
+   0
+  ],
+  [
+   "Formedium",
+   0
+  ],
+  [
+   "QuidelOrtho",
+   0
+  ],
+  [
+   "Synthose",
+   0
+  ],
+  [
+   "JPT",
+   0
+  ],
+  [
+   "IBL-Japan",
+   0
+  ],
+  [
+   "DSHB",
+   0
+  ],
+  [
+   "Bangs Lab",
+   0
+  ],
+  [
+   "Immusmol",
+   0
+  ],
+  [
+   "Plant Cell Labs",
+   0
+  ],
+  [
+   "GlycoNZ",
+   0
+  ],
+  [
+   "Biomedica Immunoassays",
+   0
+  ],
+  [
+   "BioMedica Diagnostics",
+   0
+  ],
+  [
+   "Abinvivo",
+   0
+  ],
+  [
+   "UbiQ Bio",
+   0
+  ],
+  [
+   "Eurofins DiscoverX",
+   0
+  ],
+  [
+   "Dyomics",
+   0
+  ],
+  [
+   "Kactus Biosystems",
+   0
+  ],
+  [
+   "IBL-international",
+   0
+  ],
+  [
+   "Bovogen",
+   0
+  ],
+  [
+   "Anogen",
+   0
+  ],
+  [
+   "DIMA BIOTEC",
+   1
+  ],
+  [
+   "MP Biomedicals",
+   1
+  ],
+  [
+   "Liposoma",
+   1
+  ],
+  [
+   "System Biosciences(SBI)",
+   1
+  ],
+  [
+   "Abinscience",
+   1
+  ],
+  [
+   "Ethos Biosciences",
+   1
+  ],
+  [
+   "MONOSAN",
+   1
+  ],
+  [
+   "BioAssay Systems",
+   1
+  ],
+  [
+   "Mercodia",
+   1
+  ],
+  [
+   "BioAuxilium",
+   1
+  ],
+  [
+   "Diagnostic Automation(RapidTest)",
+   1
+  ],
+  [
+   "ATTO-TEC",
+   1
+  ],
+  [
+   "CITEQ Biologics",
+   1
+  ],
+  [
+   "Medicago Group",
+   1
+  ],
+  [
+   "AnaSpec",
+   1
+  ],
+  [
+   "Qkine",
+   1
+  ],
+  [
+   "ProFoldin",
+   1
+  ],
+  [
+   "Quantabio",
+   1
+  ],
+  [
+   "Enzyme Research Laboratories(ERL)",
+   1
+  ],
+  [
+   "Raybiotech",
+   1
+  ],
+  [
+   "AAT Bioquest",
+   1
+  ],
+  [
+   "Abbexa",
+   1
+  ],
+  [
+   "Agrisera",
+   1
+  ],
+  [
+   "ALPCO",
+   1
+  ],
+  [
+   "Assay Genie",
+   1
+  ],
+  [
+   "Bertin Bioreagent",
+   1
+  ],
+  [
+   "BioXCell",
+   1
+  ],
+  [
+   "BPS Bioscience",
+   1
+  ],
+  [
+   "Cell Biolabs",
+   1
+  ],
+  [
+   "Cytoskeleton",
+   1
+  ],
+  [
+   "Duchefa Biochemie B.V.",
+   1
+  ],
+  [
+   "Echelon",
+   1
+  ],
+  [
+   "Epigentek",
+   1
+  ],
+  [
+   "ICL",
+   1
+  ],
+  [
+   "LifeSensors",
+   1
+  ],
+  [
+   "Mabtech",
+   1
+  ],
+  [
+   "Norgen Biotek",
+   1
+  ],
+  [
+   "PBL Assay Science",
+   1
+  ],
+  [
+   "ProSpec",
+   1
+  ],
+  [
+   "Synaptic Systems",
+   1
+  ],
+  [
+   "Worthington",
+   1
+  ],
+  [
+   "Svar Life Science",
+   1
+  ],
+  [
+   "Leinco Technologies",
+   1
+  ],
+  [
+   "TopoGEN",
+   1
+  ],
+  [
+   "NeuroMab",
+   2
+  ],
+  [
+   "Chondrex",
+   2
+  ],
+  [
+   "Hypoxyprobe",
+   2
+  ],
+  [
+   "Alpha Diagnostic International",
+   2
+  ],
+  [
+   "Bertin Instruments",
+   2
+  ],
+  [
+   "Promab",
+   2
+  ],
+  [
+   "Antibodies-online",
+   2
+  ],
+  [
+   "Calbiotech",
+   2
+  ],
+  [
+   "MiTeGen",
+   2
+  ],
+  [
+   "CellMosaic",
+   2
+  ],
+  [
+   "Aviva Systems Biology",
+   2
+  ],
+  [
+   "Conju-Probe",
+   2
+  ],
+  [
+   "PluriSelect",
+   2
+  ],
+  [
+   "Eagle Biosciences",
+   2
+  ],
+  [
+   "Moss Bio",
+   2
+  ],
+  [
+   "PROGEN",
+   2
+  ],
+  [
+   "Innovagen",
+   2
+  ],
+  [
+   "Tymora Analytical",
+   2
+  ],
+  [
+   "BMA Biomedicals",
+   2
+  ],
+  [
+   "BioPAL",
+   2
+  ],
+  [
+   "Life Diagnostics",
+   2
+  ],
+  [
+   "QuickZyme",
+   2
+  ],
+  [
+   "Athens Research&Technology",
+   2
+  ],
+  [
+   "QA-Bio",
+   2
+  ],
+  [
+   "Sicgen antibodies",
+   2
+  ],
+  [
+   "TheWell Bioscience",
+   2
+  ],
+  [
+   "BiCell Scientific",
+   2
+  ],
+  [
+   "Abbkine",
+   2
+  ],
+  [
+   "BioVinc",
+   2
+  ],
+  [
+   "Eurogentec",
+   2
+  ],
+  [
+   "Novatein Biosciences",
+   2
+  ],
+  [
+   "EpigenDx",
+   2
+  ],
+  [
+   "PANAGENE",
+   2
+  ],
+  [
+   "GERBU",
+   2
+  ],
+  [
+   "Demeditec",
+   2
+  ],
+  [
+   "Zedira",
+   2
+  ],
+  [
+   "Rapp Polymere",
+   2
+  ],
+  [
+   "Antibodies.com",
+   2
+  ],
+  [
+   "PNA Bio",
+   2
+  ],
+  [
+   "BNCC",
+   2
+  ],
+  [
+   "TargetMol",
+   2
+  ],
+  [
+   "AntibodySystem",
+   2
+  ],
+  [
+   "VIDIA",
+   2
+  ],
+  [
+   "Hooke labs",
+   2
+  ],
+  [
+   "HMGBiotech",
+   2
+  ],
+  [
+   "Molecular Depot",
+   2
+  ],
+  [
+   "TCI",
+   3
+  ],
+  [
+   "CellSafe",
+   4
+  ],
+  [
+   "LDN",
+   4
+  ],
+  [
+   "Click Chemistry Tools",
+   4
+  ],
+  [
+   "NanoLight & Prolume",
+   4
+  ],
+  [
+   "Antylia Scientific",
+   4
+  ],
+  [
+   "Lectenz Bio",
+   4
+  ],
+  [
+   "AntibodiesInc",
+   4
+  ],
+  [
+   "PhaRNA",
+   4
+  ],
+  [
+   "Aves Labs",
+   4
+  ],
+  [
+   "Stallergenes Greer",
+   4
+  ],
+  [
+   "Nanocs",
+   4
+  ],
+  [
+   "EENZYME",
+   4
+  ],
+  [
+   "Pel-Freez Biologicals",
+   4
+  ],
+  [
+   "Steraloids",
+   4
+  ],
+  [
+   "Cube Biotech",
+   4
+  ],
+  [
+   "ABM",
+   4
+  ],
+  [
+   "Neuromics",
+   4
+  ],
+  [
+   "Elicityl",
+   4
+  ],
+  [
+   "3Helix",
+   4
+  ],
+  [
+   "Micromod",
+   4
+  ],
+  [
+   "BroadPharm",
+   4
+  ],
+  [
+   "NIPPON Genetics",
+   4
+  ],
+  [
+   "Milenia Biotec",
+   4
+  ],
+  [
+   "Advanced BioMatrix",
+   4
+  ],
+  [
+   "Spherotech",
+   4
+  ],
+  [
+   "APExBIO",
+   4
+  ],
+  [
+   "Rossix",
+   4
+  ],
+  [
+   "Plant Cell Technology",
+   4
+  ],
+  [
+   "Matriks Biotek",
+   4
+  ],
+  [
+   "Jena Bioscience",
+   4
+  ],
+  [
+   "Biosynth",
+   4
+  ],
+  [
+   "AkrivisBio",
+   4
+  ],
+  [
+   "Genvivo",
+   4
+  ],
+  [
+   "Meisen Cell美森细胞",
+   4
+  ],
+  [
+   "模基生物（ABW）",
+   4
+  ],
+  [
+   "博岳生物",
+   4
+  ],
+  [
+   "Phosphosolutions",
+   4
+  ],
+  [
+   "Bioworld",
+   4
+  ],
+  [
+   "Covalab",
+   4
+  ],
+  [
+   "Arbor Assays",
+   4
+  ],
+  [
+   "Haemtech",
+   4
+  ],
+  [
+   "Jotbody",
+   4
+  ],
+  [
+   "Croyez Bioscience",
+   4
+  ],
+  [
+   "LKT Labs",
+   4
+  ],
+  [
+   "Detroit R&D",
+   4
+  ],
+  [
+   "FD NeuroTech",
+   4
+  ],
+  [
+   "OZ Biosciences",
+   4
+  ],
+  [
+   "Nordic BioSite",
+   4
+  ],
+  [
+   "TdB Labs",
+   5
+  ],
+  [
+   "Polypure AS",
+   5
+  ],
+  [
+   "ELISA Systems",
+   5
+  ],
+  [
+   "CompTech",
+   5
+  ],
+  [
+   "Polymer Source",
+   5
+  ],
+  [
+   "Reddot Biotech",
+   5
+  ],
+  [
+   "PolySciTech",
+   5
+  ],
+  [
+   "PeproTech",
+   5
+  ],
+  [
+   "Krishgen",
+   5
+  ],
+  [
+   "GroPep",
+   5
+  ],
+  [
+   "Kingfisher Biotech",
+   5
+  ],
+  [
+   "Fluorochrome",
+   5
+  ],
+  [
+   "ATSbio",
+   5
+  ],
+  [
+   "Kamiya",
+   5
+  ],
+  [
+   "Bio-Helix",
+   5
+  ],
+  [
+   "Immunochemistry",
+   5
+  ],
+  [
+   "IQ Products",
+   5
+  ],
+  [
+   "ReliaTech",
+   5
+  ],
+  [
+   "BellBrook",
+   5
+  ],
+  [
+   "BioVendor",
+   5
+  ],
+  [
+   "Immundiagnostik",
+   5
+  ],
+  [
+   "Medkoo Biosciences",
+   5
+  ],
+  [
+   "Rockland",
+   5
+  ],
+  [
+   "Nanoprobes",
+   5
+  ],
+  [
+   "ProSci",
+   5
+  ],
+  [
+   "Ebba Biotech",
+   5
+  ],
+  [
+   "Biomatik",
+   5
+  ],
+  [
+   "FabGennix",
+   5
+  ],
+  [
+   "ichorbio",
+   5
+  ],
+  [
+   "CalBioreagents",
+   5
+  ],
+  [
+   "Enzo",
+   5
+  ],
+  [
+   "ECM Biosciences",
+   5
+  ],
+  [
+   "DIAsource",
+   5
+  ],
+  [
+   "Columbia",
+   5
+  ],
+  [
+   "LC Laboratories",
+   5
+  ],
+  [
+   "Icosagen",
+   5
+  ],
+  [
+   "MyBioSource",
+   5
+  ],
+  [
+   "Atlas antibodies",
+   5
+  ],
+  [
+   "Biosensis",
+   5
+  ],
+  [
+   "Crystal Chem",
+   5
+  ],
+  [
+   "Equitech-Bio",
+   5
+  ],
+  [
+   "EXBIO",
+   5
+  ],
+  [
+   "Fitzgerald",
+   5
+  ],
+  [
+   "Hycult",
+   5
+  ],
+  [
+   "ImmunoReagents",
+   5
+  ],
+  [
+   "LigaTrap",
+   5
+  ],
+  [
+   "Lumiprobe",
+   6
+  ],
+  [
+   "Matreya",
+   6
+  ],
+  [
+   "Solis BioDyne",
+   6
+  ],
+  [
+   "Usbiological",
+   6
+  ],
+  [
+   "TRC",
+   6
+  ],
+  [
+   "StressMarq",
+   6
+  ],
+  [
+   "Abcam",
+   7
+  ],
+  [
+   "Cytiva",
+   8
+  ],
+  [
+   "Pall",
+   9
+  ],
+  [
+   "Biacore",
+   10
+  ],
+  [
+   "HyClone",
+   11
+  ],
+  [
+   "Amersham",
+   10
+  ],
+  [
+   "Whatman",
+   12
+  ],
+  [
+   "Enzo",
+   13
+  ],
+  [
+   "R&D Systems",
+   13
+  ],
+  [
+   "BioVision",
+   13
+  ],
+  [
+   "Sengenics",
+   13
+  ],
+  [
+   "Agrisera",
+   13
+  ],
+  [
+   "Quidel",
+   14
+  ],
+  [
+   "Swant",
+   15
+  ],
+  [
+   "Svar Life Science",
+   16
+  ],
+  [
+   "Pel-Freez Biologicals",
+   17
+  ],
+  [
+   "GeminiBio",
+   18
+  ],
+  [
+   "Emfret",
+   19
+  ],
+  [
+   "Rossix",
+   20
+  ],
+  [
+   "Quansys Biosciences",
+   21
+  ],
+  [
+   "MiTeGen",
+   22
+  ],
+  [
+   "BioLegend",
+   23
+  ],
+  [
+   "PeproTech",
+   23
+  ],
+  [
+   "Alpha Diagnostic International",
+   23
+  ],
+  [
+   "U-CyTech",
+   23
+  ],
+  [
+   "Mabtech",
+   23
+  ],
+  [
+   "Axis-Shield",
+   23
+  ],
+  [
+   "Hycult",
+   24
+  ],
+  [
+   "Bethyl Laboratories",
+   23
+  ],
+  [
+   "BioVision",
+   23
+  ],
+  [
+   "Chromatrap",
+   23
+  ],
+  [
+   "SPL",
+   23
+  ],
+  [
+   "LGC",
+   25
+  ],
+  [
+   "Nexcelom",
+   25
+  ],
+  [
+   "BioLegend",
+   26
+  ]
+ ],
+ "brandOffices": {
+  "GenScript": {
+   "label": "品牌中国区",
+   "contact": "product@genscript.com.cn",
+   "url": "https://www.genscript.com.cn/distributor.html"
+  },
+  "NeoBioscience": {
+   "label": "品牌中国区",
+   "contact": "400-6800-892",
+   "url": "https://www.neobioscience.net/supports/ordering.html"
+  },
+  "Promega": {
+   "label": "品牌中国区",
+   "contact": "010-58256268 · info@promega.com.cn",
+   "url": "https://minisite.promega.com.cn/purchase/index395.html"
+  },
+  "Proteintech": {
+   "label": "品牌中国区",
+   "contact": "027-87531629 · Proteintech-CN@ptglab.com",
+   "url": "https://www.ptglab.com/contact"
+  },
+  "Cell Signaling Technology": {
+   "label": "品牌中国区",
+   "contact": "400-647-3287",
+   "url": "https://www.cellsignal.cn/about-us/contact-us"
+  },
+  "TCI": {
+   "label": "品牌中国区",
+   "contact": "021-67121386 · Sales-CN@TCIchemicals.com",
+   "url": "https://www.tcichemicals.com/CN/zh/distributor/index"
+  },
+  "ABclonal": {
+   "label": "品牌中国区",
+   "contact": "400-999-6126 · sale-internaltrade@abclonal.com",
+   "url": "https://abclonal.com.cn/contact-us/"
+  },
+  "G-Biosciences": {
+   "label": "海外客服",
+   "contact": "info@GBiosciences.com",
+   "url": "https://www.gbiosciences.com/Terms-and-Conditions/"
+  },
+  "Novus Biologicals": {
+   "label": "Bio-Techne 中国",
+   "contact": "400-821-3475",
+   "url": "https://www.bio-techne.com/cn/support/contact-us"
+  },
+  "Abnova": {
+   "label": "品牌销售",
+   "contact": "sales@abnova.com",
+   "url": "https://www.abnova.com/en-global/contact/contact-us"
+  },
+  "Jackson ImmunoResearch": {
+   "label": "海外客服",
+   "contact": "cuserv@jacksonimmuno.com",
+   "url": "https://www.jacksonimmuno.com/company/contact-us/"
+  },
+  "Biotium": {
+   "label": "海外客服",
+   "contact": "order@biotium.com",
+   "url": "https://biotium.com/support/"
+  },
+  "SouthernBiotech": {
+   "label": "美国总机",
+   "contact": "国际电话 +1 205 945 1774",
+   "url": "https://www.southernbiotech.com/contact-us/"
+  },
+  "Cayman Chemical": {
+   "label": "海外客服",
+   "contact": "custserv@caymanchem.com",
+   "url": "https://www.caymanchem.com/contact/cc"
+  },
+  "Vector Laboratories": {
+   "label": "海外客服",
+   "contact": "customerservice@vectorlabs.com",
+   "url": "https://vectorlabs.com/ordering/"
+  },
+  "APExBIO": {
+   "label": "原厂列名在华窗口",
+   "contact": "400-656-3080",
+   "url": "https://www.apexbt.com/worldwide-distributors"
+  },
+  "Applygen": {
+   "label": "品牌销售部",
+   "contact": "010-62053186",
+   "url": "https://applygen.com/"
+  },
+  "Huabio": {
+   "label": "品牌订购咨询",
+   "contact": "0571-88062880 · market@huabio.cn",
+   "url": "https://huabio.cn/pages/contact-us"
+  },
+  "LICORbio": {
+   "label": "原厂列名在华窗口",
+   "contact": "info@genecompany.com",
+   "url": "https://www.genecompany.cn/"
+  },
+  "MBL": {
+   "label": "原厂列名在华窗口",
+   "contact": "010-80707015 · info@mbl-china.cn",
+   "url": "https://www.mblbio.com/bio/g/distributors/index.html"
+  },
+  "Funakoshi": {
+   "label": "出口业务部",
+   "contact": "export@funakoshi.co.jp",
+   "url": "https://www.funakoshi.co.jp/exports/contact"
+  }
+ }
+}
